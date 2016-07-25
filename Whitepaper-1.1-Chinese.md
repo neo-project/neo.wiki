@@ -10,7 +10,7 @@
 * [设计目标](https://github.com/AntShares/AntShares/wiki/Whitepaper-1.1-Chinese#%E8%AE%BE%E8%AE%A1%E7%9B%AE%E6%A0%87)
     * [合规对接实体世界](https://github.com/AntShares/AntShares/wiki/Whitepaper-1.1-Chinese#%E5%90%88%E8%A7%84%E5%AF%B9%E6%8E%A5%E5%AE%9E%E4%BD%93%E6%97%B6%E9%97%B4)
     * [满足金融交易需求](https://github.com/AntShares/AntShares/wiki/Whitepaper-1.1-Chinese#%E6%BB%A1%E8%B6%B3%E9%87%91%E8%9E%8D%E4%BA%A4%E6%98%93%E9%9C%80%E6%B1%82)
-    * [高扩展性的架构](https://github.com/AntShares/AntShares/wiki/Whitepaper-1.1-Chinese#%E9%AB%98%E6%89%A9%E5%B1%95%E6%80%A7%E7%9A%84%E6%9E%B6%E6%9E%84)
+    * [高扩展性的架构设计](https://github.com/AntShares/AntShares/wiki/Whitepaper-1.1-Chinese#%E9%AB%98%E6%89%A9%E5%B1%95%E6%80%A7%E7%9A%84%E6%9E%B6%E6%9E%84)
 * [应用场景]()
     * [股权众筹和股权交易](https://github.com/AntShares/AntShares/wiki/Whitepaper-1.1-Chinese#%E8%82%A1%E6%9D%83%E4%BC%97%E7%AD%B9%E5%92%8C%E8%82%A1%E6%9D%83%E4%BA%A4%E6%98%93)
     * [员工持股计划和资本结构表管理](https://github.com/AntShares/AntShares/wiki/Whitepaper-1.1-Chinese#%E5%91%98%E5%B7%A5%E6%8C%81%E8%82%A1%E8%AE%A1%E5%88%92%E5%92%8C%E8%B5%84%E6%9C%AC%E7%BB%93%E6%9E%84%E8%A1%A8%E7%AE%A1%E7%90%86)
@@ -109,7 +109,7 @@
 
 小蚁的愿景（mission）是“每个人的数字资产”。比特币等区块链希望构建一种平行于实体世界的平行金融系统，而小蚁希望构建一种能够对接实体世界资产的桥梁式的金融系统。同时，小蚁面向的用户群体是广泛的互联网主流用户，而不仅仅是自由主义者、极客和开发人员。为了实现这一愿景，小蚁需要在底层上采用不同的设计。
 
-### 合规对接实体时间
+### 合规对接实体世界
 
 * **用电子合同取代代币**
 
@@ -153,7 +153,7 @@
 
 需要说明的是，上述弱信任不是对某个记账节点的信任，而是对记账节点这一团体不会勾结作恶的弱信任；不是被动的中心化机构指定的信任，而是以去中心化的方式由用户自主投票选择的弱信任。
 
-### 高扩展性的架构
+### 高扩展性的架构设计
 
 * **低延迟、高吞吐、可插拔**
 
