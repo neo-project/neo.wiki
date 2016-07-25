@@ -10,7 +10,7 @@
 * [设计目标](https://github.com/AntShares/AntShares/wiki/Whitepaper-1.1-Chinese#%E8%AE%BE%E8%AE%A1%E7%9B%AE%E6%A0%87)
     * [合规对接实体世界](https://github.com/AntShares/AntShares/wiki/Whitepaper-1.1-Chinese#%E5%90%88%E8%A7%84%E5%AF%B9%E6%8E%A5%E5%AE%9E%E4%BD%93%E6%97%B6%E9%97%B4)
     * [满足金融交易需求](https://github.com/AntShares/AntShares/wiki/Whitepaper-1.1-Chinese#%E6%BB%A1%E8%B6%B3%E9%87%91%E8%9E%8D%E4%BA%A4%E6%98%93%E9%9C%80%E6%B1%82)
-    * [高扩展性的架构设计](https://github.com/AntShares/AntShares/wiki/Whitepaper-1.1-Chinese#%E9%AB%98%E6%89%A9%E5%B1%95%E6%80%A7%E7%9A%84%E6%9E%B6%E6%9E%84)
+    * [高扩展性的架构设计](https://github.com/AntShares/AntShares/wiki/Whitepaper-1.1-Chinese#%E9%AB%98%E6%89%A9%E5%B1%95%E6%80%A7%E7%9A%84%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1)
 * [应用场景]()
     * [股权众筹和股权交易](https://github.com/AntShares/AntShares/wiki/Whitepaper-1.1-Chinese#%E8%82%A1%E6%9D%83%E4%BC%97%E7%AD%B9%E5%92%8C%E8%82%A1%E6%9D%83%E4%BA%A4%E6%98%93)
     * [员工持股计划和资本结构表管理](https://github.com/AntShares/AntShares/wiki/Whitepaper-1.1-Chinese#%E5%91%98%E5%B7%A5%E6%8C%81%E8%82%A1%E8%AE%A1%E5%88%92%E5%92%8C%E8%B5%84%E6%9C%AC%E7%BB%93%E6%9E%84%E8%A1%A8%E7%AE%A1%E7%90%86)
@@ -163,7 +163,7 @@
 
 另外，小蚁采用可插拔模块化设计。用户可以自换共识机制，ECC/散列算法，P2P网络协议等模块。同时，只要把小蚁股视为联盟/企业的投票权，小蚁就可以很容易的改造为联盟/私有链。商业机构可以在小蚁公有链上进行概念验证，如有需要则可以快速迁移到联盟/私有链模式；反之，商业机构先运营小蚁派生的联盟/私有链，如有需要则可以快速迁移到小蚁公有链，而无需对周边系统大动干戈。
 
-### 分层设计和超导交易
+* **分层设计和超导交易**
 
 为了在支持多种资产，多类型交易的同时达到良好的扩展性，分层设计是必不可少的。Ripple、比特股、NXT等带有去中心化交易所功能的区块链没有采用分层设计，由区块链本身实现订单簿和交易撮合功能。在这类区块链上，挂单、撤单、撮合等操作均记录在区块链上，这种设计具有多重弊端：
 
