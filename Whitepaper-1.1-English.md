@@ -1,4 +1,5 @@
 Translation of the Whitepaper V1.1 from Chinese is under way...
+
 Note: This whitepaper may be subject to future editing.
 
 * [**I. Antshare in General**](#)
