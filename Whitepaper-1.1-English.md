@@ -185,5 +185,22 @@ Airlines, telecom operators, banks and hotels have already been issuing their ow
 
 However, the databases of these issuing bodies are information silos. Company A cannot acquire information on Company B’s issuance, making the credit points of A and B impossible to interoperate. But credit points issued on the Antshare Blockchain can be openly, transparently and confidently checked by anyone. This shall contain the issuer’s spamming incentives. Users’ transaction demands and market makers’ profit-seeking will forge a new market of multiple kinds of credit points, activating a large sum of sleeping points.
 
+### **Supply Chain Finance**
+
+Supply Chain Finance may include multiple business modes and segments, ranging from factoring, trade finance, warehouse receipt finance, accounts receivable finance to corporate notes and credit financing in the supply chain. A blockchain-based distributed irrevocable business information platform provides authentic, effective and low-cost solutions to segments like participant verification, transaction validation, timeliness validation, bank due diligence and corporate financing documentation, thus enhancing the general efficiency of the supply chain finance.
+
+### **Others**
+
+With its asset issuance functionality, Antshare can be utilized for issuance of fund shares and asset vouchers. Meanwhile, Antshare’s digital contract functionality can be applied for evidence storage and financial contracting. Also, its decentralized transaction functionality has potentials in commodity exchanges and foreign exchange tradings.
+
+## **Legal Status**
+
+To be edited…
+
+A universal natural currency capable of payment and pricing does not exist in the Antshare; rather, fiat currencies like the RMB are introduced through gateways. Antshare itself is NOT a digital currency, but a blockchain protocol, eliminating currency-related legal issues and excluding it from the definition of a digital currency in the Notification on Preventing the Risks Posed by the Bitcoin published by 5 ministries of China. Antshare, by its nature, can enter into cooperation with banks and third-party payment providers.
+
+Individual and institutional users of Antshare could perform real-name authentication through government-authorized CAs. Also, stock equity registration on the Antshare is signed with the digital signatures of real-name authenticated companies. Every trade and transfer of equities will be signed by the transferor, the transferee and the issuing body. This is to say, before every transfer and trade of equities, the issuing company who shall later be engaged in the signing, will be obligated to ensure the trade is in compliance with the Company Law, concerning consent from at least half of the original shareholders, pre-emptive rights, and limit on the number of shareholders. Transfer and trade of equities on the Antshare is essentially an e-contract digitally signed by parties involved.
+
+Antshare has built-in KYC and AML APIs. Third-party payment providers, banks and other financial institutions may utilize the Antshare protocol with compliance. For the sake of lost private keys, Antshare has an asset-retrieving mechanism in place, i.e. even if you lose the private key to a certain address, assets within it are still retrievable without helps from a third party.
 
 _to be continued..._
