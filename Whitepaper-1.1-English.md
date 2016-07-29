@@ -4,41 +4,42 @@ Note:
 This whitepaper is subject to future editing.  
 Should there be any inconsistency, the Chinese version shall prevail.
 
-* [**I. Antshare in General**](#)
+* [**I. Antshare in General**](#a)
 
-* [Antshare and the Blockchain](##)
- * [What is Antshare?](###)
- * [What is the Blockchain?](###)
- * [The Technological Core of the Blockchain](###)
+* [Antshare and the Blockchain](#a)
+ * [What is Antshare?](#a)
+ * [What is the Blockchain?](#a)
+ * [The Technological Core of the Blockchain](#b)
 
-* [Design Goals](##)
- * [Linking the Real-World with Compliance](###)
- * [Meeting the Demands of Financial Trades](###)
- * [Highly Scalable Frame Design](###)
+* [Design Goals](#c)
+ * [Linking the Real-World with Compliance](#c)
+ * [Meeting the Demands of Financial Trades](#d)
+ * [Highly Scalable Frame Design](#e)
 
-* [Application Scenarios](##)
- * [CrowdFunding and Trading of Stock Equities](###)
- * [ESOP and Cap Table Management](###)
- * [P2P Financing](###)
- * [Credit Point Management](###)
- * [Supply Chain Finance](###)
- * [Others](###)
+* [Application Scenarios](#f)
+ * [CrowdFunding and Trading of Stock Equities](#f)
+ * [ESOP and Cap Table Management](#f)
+ * [P2P Financing](#g)
+ * [Credit Point Management](#g)
+ * [Supply Chain Finance](#g)
+ * [Others](#g)
 
-* [Legal Status](##)
+* [Legal Status](#h)
 
-* [**II. Economic Model**](#)
+* [**II. Economic Model**](#i)
 
-* [Built-in Assets and Fees](##)
- * [Systemic Fees](###)
- * [AntShares (ANS)](###)
- * [AntCoins (ANC)](###)
+* [Built-in Assets and Fees](#i)
+ * [Systemic Fees](#i)
+ * [AntShares (ANS)](#j)
+ * [AntCoins (ANC)](#j)
 
-* [Distribution and Issuance](##)
- * [Distribution of AntShares](###)
- * [Issuance of AntCoins](###)
+* [Distribution and Issuance](#k)
+ * [Distribution of AntShares](#k)
+ * [Issuance of AntCoins](#k)
 
-
+<a name="a">
 # **I. Antshare in General**
+</a>
 
 ## **Antshare and the Blockchain**
 
@@ -54,7 +55,9 @@ The term Blockchain originates from Bitcoin. In his bitcoin whitepaper, Satoshi 
 
 Since 2015, mainstream financial players started to look into systems like bitcoin, ethereum and Ripple. These financial institutions took a separate view on the underlying technology and the upper-level business of systems like bitcoin. They have been calling the combination of these underlying technologies as the _blockchain technology_. The blockchain technology is the combination of cryptography, network topology, consensus algorithm and game theory, etc, with technical modules like Proof of Work, Proof of Stake, Smart Contract, Lighting Network and Side Chain atop. 
 
+<a name="b">
 ### **The Technological Core of the Blockchain**
+</a>
 
 We consider the technological core of the blockchain is about how to reach consensus on a distributed basis, i.e. by what mechanism, nodes in a network of no center node (or multiple center nodes) reach consensus on all transactions within the network. This consensus includes elements like the contents, the validity and the chronological order of transactions.
 
@@ -90,7 +93,9 @@ We consider the Smart Contract in a blockchain system is a re-consensus reached 
 
 Apart from the aforementioned consensus, blockchain may integrate technical modules far beyond the distributed-consensus-related, such as the Lightning Network, Side Chain, Cross-Chain Transaction, Stealth Address and Confidential Transaction.
 
+<a name="c">
 ## **Design Goals**
+</a>
 
 The mission of the Antshare is about _digital assets for everyone_. Bitcoin wants to create a financial system parallel to the existing ones whereas Antshare is about building a financial system bridging the real-world assets. Meanwhile, the user-base of the Antshare is the great majority of Internet users, not just for Libertarians, Geeks and developers. To reach this goal, Antshare takes a very different underlying design.
 
@@ -110,7 +115,9 @@ Antshare employs digital certificate to perform user identity authentication. Us
 
 Rather than the X.509 digital certificate solution, Antshare employs blockchain to maintain the certificate revocation list and is set to gradually develop a blockchain-based digital certificate and identity authentication solution.
 
+<a name="d">
 ### **Meeting the Demands of Financial Trades**
+</a>
 
 **•Certainty Bookkeeping without Forks**
 
@@ -143,7 +150,9 @@ Moreover, several dozens of Gigabytes of historical data of bitcoin in the past 
 
 With Antshare, our design goal is to have a clear division of the system’s workload. Bookkeeping nodes are at the center of the Antshare Blockchain. They are trusted by the holders of AntShares in reaching consensus and generating new blocks. Full nodes are critical participants of the Antshare network. They are run by service providers to store complete historical data and detect and relay transactions. Ordinary users run light nodes or simply access the network with their client. An ordinary user may access service providers in the Antshare eco-system via a web-browser or a mobile App to synchronize and store data that are only relevant to the user in question. The Antshare Blockchain adopts the weak-trust-based Joint Bookkeeping mode, that is to say, digital signatures of the bookkeeping nodes are included in blocks. Users do not have to download full historical data to verify the current block. We consider this conducive to our mission, _digital assets for everyone_.
 
+<a name="e">
 ### **Highly Scalable Frame Design**
+</a>
 
 **Low Latency, High Throughput and Pluggable**
 
@@ -169,7 +178,9 @@ Parties involved in a superconducting transaction do not need to escrow their as
 
 With the superconducting transaction mechanism, users enjoy absolute control. They can actively launch double-spending attack to avoid the order in question being settled. Exchanges, on the other hand, may blacklist the user as punishment and deterrence.
 
+<a name="f">
 ## **Application Scenarios**
+</a>
 
 ### **CrowdFunding and Trading of Stock Equities**
 
@@ -185,7 +196,9 @@ Blockchain-based Antshare is far more economical and secured than a centralized 
 
 For the time being, ESOP solution consultancy firms provide paper-based plans. With Antshare, they can provide a powerful digitalized management solution to their client companies.
 
+<a name="g">
 ### **P2P Financing**
+</a>
 
 The Antshare Blockchain addresses multiple existing problems with P2P financing platforms, such as the lack of information transparency, insufficient credit investigation and poor liquidity of creditor claims.
 
@@ -210,7 +223,9 @@ Supply Chain Finance may include multiple business modes and segments, ranging f
 
 With its asset issuance functionality, Antshare can be utilized for issuance of fund shares and asset vouchers. Meanwhile, Antshare’s digital contract functionality can be applied for evidence storage and financial contracting. Also, its decentralized transaction functionality has potentials in commodity exchanges and foreign exchange tradings.
 
+<a name="h">
 ## **Legal Status**
+</a>
 
 To be edited…
 
@@ -220,7 +235,9 @@ To be edited…
 
 >Antshare has built-in KYC and AML APIs. Third-party payment providers, banks and other financial institutions may utilize the Antshare protocol with compliance. For the sake of lost private keys, Antshare has an asset-retrieving mechanism in place, i.e. even if you lose the private key to a certain address, assets within it are still retrievable without helps from a third party.
 
+<a name="i">
 # **II. Economic Model**
+</a>
 
 ## **Built-in Assets and Fees**
 
@@ -242,7 +259,9 @@ Extra Service Charge is the fee paid by AntCoins for advanced functionalities of
 
 Extra service charge will be written into the corresponding addresses of the AntShares proportionally in real-time. AntShares holders may claim the AntCoins registered in their names anytime they wish to.
 
+<a name="j">
 ### **AntShares (ANS)**
+</a>
 
 100 Million AntShares exist, representing All of the ownership of the Antshare Blockchain. These 100 Million ANS will be created at once in the Genesis Block and distributed based on certain plans. The total number of Antshares is set at 100 Million, no alteration. The minimum unit of the ANS is 1 AntShare, no further division.
 
@@ -268,7 +287,9 @@ ANC are used for
 
 •Bookkeeper Nominee Deposit as collateral
 
+<a name="k">
 ## **Distribution and Issuance**
+</a>
 
 ### **Distribution of AntShares**
 
