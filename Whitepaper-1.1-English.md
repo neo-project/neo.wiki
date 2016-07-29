@@ -72,7 +72,7 @@ oProof of Work: Bitcoin, Ethereum(present)
 
 oProof of Stake: Peercoin, NXT, Ethereum(future)
 
-oProof of Stake and Stake by Proxy: BitShare, Crypti, Lisk
+oDelegated Proof by Stake: BitShare, Crypti, Lisk
 
 oUNL/Quorum Slice：Ripple, Stellar
 
