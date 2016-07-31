@@ -1,4 +1,4 @@
-![cover](https://github.com/AntShares/AntShares/blob/master/WP_cn%20Cover.png)
+![cover](https://raw.githubusercontent.com/wiki/AntShares/AntShares/images/WP_cn%20Cover.png)
 
 导读
 
@@ -302,7 +302,7 @@ SSYfWvN36FsWejmGXyhBtP5iKq9EGuaEPr（SM2 算法对应地址）
 用户在使用小蚁时，以此公钥对应的私钥对交易进行签名。该签名符合  
 中国《电子签名法》中“可靠电子签名”的定义，具备法律效力。（见图 2）
   
-![identity_explained](https://github.com/AntShares/AntShares/blob/master/WP1.1%E5%AE%9E%E5%90%8D%E8%AE%A4%E8%AF%81%E5%9B%BE%E8%A7%A3.png)
+![identity_explained](https://raw.githubusercontent.com/wiki/AntShares/AntShares/images/WP1.1%E5%AE%9E%E5%90%8D%E8%AE%A4%E8%AF%81%E5%9B%BE%E8%A7%A3.png)
 
 包含用户身份信息的数字证书由用户自行保存，不存储在小蚁区块链上。  
 因此，除非用户主动向他人提供数字证书，任何第三方均无法获知其身份信  
@@ -426,7 +426,7 @@ c) 作为记账候选人押金
 手方。“超导交易”即通过委托交易这种交易类型来实现。超导交易的委单
 
 数据结构如下：   
-![ST_explained](https://github.com/AntShares/AntShares/blob/master/ST_explained.png)
+![ST_explained](https://raw.githubusercontent.com/wiki/AntShares/AntShares/images/ST_explained.png)
 
 <a name="n">
 ##4.3 记账相关交易 
@@ -481,7 +481,7 @@ c) 作为记账候选人押金
 他必要的检索和校验信息。 
 
 小蚁的区块数据结构如下图示：  
-![block_data_explained](https://github.com/AntShares/AntShares/blob/master/Block_Data_Explained.png)
+![block_data_explained](https://raw.githubusercontent.com/wiki/AntShares/AntShares/images/Block_Data_Explained.png)
    
 一个完整的区块链包含了自创世块以来的所有交易信息，依次执行这些  
 交易就能得到当前的所有资产的归属和状态。 
