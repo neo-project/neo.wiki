@@ -181,7 +181,7 @@ Ripple、Bitshares、Counterparty 等区块链是一种日志型区块链，所�
 
 <a name="d">  
 ##1.5 小蚁的特点 
-<d>
+</a>
 
 ###1.5.1 合规对接实体金融 
 
