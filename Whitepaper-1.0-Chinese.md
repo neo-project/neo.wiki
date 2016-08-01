@@ -1,5 +1,10 @@
 ![cover](https://raw.githubusercontent.com/wiki/AntShares/AntShares/images/WP_cn%20Cover.png)
 
+> 注：更新的白皮书已在修订中，请访问
+> [Whitepaper 1.1 Chinese](https://github.com/AntShares/AntShares/wiki/Whitepaper-1.1-Chinese)，或
+> [Whitepaper 1.1 English](https://github.com/AntShares/AntShares/wiki/Whitepaper-1.1-English)
+
+
 导读
 
 第 1 章“概述”是对小蚁的高层次描述，适合任何人士阅读。 
