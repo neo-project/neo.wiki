@@ -1,24 +1,24 @@
 ![wp_en cover](https://cloud.githubusercontent.com/assets/20634696/17281844/c1ff3cb4-57d1-11e6-91ef-5eb3e9635e8a.png)
 
-> A newer version of this paper is under revision. The links are [Whitepaper 1.1 Chinese](https://github.com/AntShares/AntShares/wiki/Whitepaper-1.1-Chinese) and [Whitepaper 1.1 English](https://github.com/AntShares/AntShares/wiki/Whitepaper-1.1-English)
+> A newer version of this paper is under revision. The links are [Whitepaper 1.1 Chinese](https://github.com/Antshares/Antshares/wiki/Whitepaper-1.1-Chinese) and [Whitepaper 1.1 English](https://github.com/Antshares/Antshares/wiki/Whitepaper-1.1-English)
 
 Introduction
 
-Charpter 1 Overview is a generalized description of Antshare, for all readers.
+Charpter 1 Overview is a generalized description of Antshares, for all readers.
 
-Charpter 2-7 comprises logical description of the Antshare techlogocial solution,  
+Charpter 2-7 comprises logical description of the Antshares techlogocial solution,  
 for readers with background knowledge of the blockchain.  
 
 As an open-source project in compliance with the MIT open-source protocol,  
-Antshare source codes are stored at https://github.com/AntShares/AntShares 
+Antshares source codes are stored at https://github.com/Antshares/Antshares 
 
 # Table of Contents
 
 **[1 Overview](#a)**
 
-* [1.1 What is the Antshare?](#a)
+* [1.1 What is the Antshares?](#a)
 * [1.2 What is the blockchain?](#a)
-* [1.3 Application Scenarios of the Antshare](#b)
+* [1.3 Application Scenarios of the Antshares](#b)
     * [1.3.1 Stock Equity CrowdFunding](#b)
     * [1.3.2 P2P Finance](#b)
     * [1.3.3 ESOP](#b)
@@ -28,7 +28,7 @@ Antshare source codes are stored at https://github.com/AntShares/AntShares
     * [1.4.1 Decentralization of Power vs. Decentralization of Transaction](#c)
     * [1.4.2 Settlement Blockchain vs. Log Blockchain](#c)
     * [1.4.3 Parallel-to-Finance vs. Bridging-the-Finance](#c)
-* [1.5 Characteristics of the Antshare](#d)
+* [1.5 Characteristics of the Antshares](#d)
     * [1.5.1 Bridging Real-World Finance with Compliance](#d)
     * [1.5.2 Decentralized "Super-Conducting" Transactions](#d)
     * [1.5.3 Familiar User Experience](#d)
@@ -43,7 +43,7 @@ Antshare source codes are stored at https://github.com/AntShares/AntShares
 **[3 Assets](#j)**
 
 * [3.1 Natural Assets](#j)
-    * [3.1.1 AntShare－ANS](#j)
+    * [3.1.1 Antshares－ANS](#j)
     * [3.1.2 AntCoin－ANC](#j)
 * [3.2 User Issuance](#k)  
 
@@ -75,14 +75,14 @@ Antshare source codes are stored at https://github.com/AntShares/AntShares
 #1 Overview
 </a>
 
-##1.1 What is the Antshare?
+##1.1 What is the Antshares?
 
-Antshare is a blockchain-based decentralized network protocol, capable of  
+Antshares is a blockchain-based decentralized network protocol, capable of  
 digitalizing real-world assets and rights and, via a peer-to-peer network,  
 enabling financial services including registration, issuance, tranfer, trade,  
 clearing, and settlement.
 
-Antshare could be applied to stock equity crowdfunding, p2p finance, digital  
+Antshares could be applied to stock equity crowdfunding, p2p finance, digital  
 asset management and smart contracts, etc.
 
 ##1.2 What is the Blockchain?
@@ -99,36 +99,36 @@ is overwhelmingly better than a traditional and centralized one. We believe
 the Blockchain could become the mainstream underlying technology for financial networks.
 
 <a name="b">
-##1.3 Application Scenarios of the Antshare： 
+##1.3 Application Scenarios of the Antshares： 
 </a>
 
 ###1.3.1 Stock Equity CrowdFunding
 
-Antshare can be applied to stock equity crowdfunding. Upon completion  
-of the crowdfunding, start-ups could use Antshare to manage the equities  
+Antshares can be applied to stock equity crowdfunding. Upon completion  
+of the crowdfunding, start-ups could use Antshares to manage the equities  
 held by various shareholders. Stock equity trades could be available  
-with the Antshare-enabled decentralized trading mechanism. While start-ups  
+with the Antshares-enabled decentralized trading mechanism. While start-ups  
 acquire a market valuation and liquidity, their users would be offered  
-with an exit mechanism. By registering stock equities on the Antshare  
+with an exit mechanism. By registering stock equities on the Antshares  
 Blockchain, start-ups may acquire funding in a *Blockchain-IPO* fashion.
 
 ###1.3.2 P2P Finance 
 
-P2P Finance sector may utilize Antshare for registering creditor's claims,  
+P2P Finance sector may utilize Antshares for registering creditor's claims,  
 making them transferrable and tradable, thus increasing the liquidity.  
 They may reach users beyond its own clientele. Users, on the other hand,  
 can be assured to purchase long-term claims with high interest rates  
-without worring for an emergency monetization. With Antshare's trading  
+without worring for an emergency monetization. With Antshares's trading  
 system, they may monetize their long-term bonds under discount.
 
-Additionally, companies could utilize Antshare for issuing their own  
+Additionally, companies could utilize Antshares for issuing their own  
 company bonds.
 
 ###1.3.3 ESOP, Employee Stock Ownership Plan
 
-Companies with ESOPs may use Antshare for management of the employee  
-shareholders. Instead of developing its own system, simply utilizing the Antshare  
-would be a much more economical and secured approach. Antshare, by design,  
+Companies with ESOPs may use Antshares for management of the employee  
+shareholders. Instead of developing its own system, simply utilizing the Antshares  
+would be a much more economical and secured approach. Antshares, by design,  
 offers flexible stock transfer control to client companies. A company may,  
 for example, set a limit that only designated employees may hold company stocks,  
 or, set a proportion on the stocks transfferable and tradable, say, only 25%  
@@ -137,23 +137,23 @@ of the stocks held by an employee could be traded every year.
 ###1.3.4 E-Contract 
 
 
-Unlike blockchain-based payment systems like the Bitcoin, Antshare is  
+Unlike blockchain-based payment systems like the Bitcoin, Antshares is  
 rather an e-contract system. Users sign the contracts with their own private keys  
-for the exchange of digital assets. In fact, Antshare can be deployed for  
+for the exchange of digital assets. In fact, Antshares can be deployed for  
 signing any kind of e-contract. If the subject matter of the contract are  
-registered digital assets on the Antshare Blockchain, the contract will be  
+registered digital assets on the Antshares Blockchain, the contract will be  
 automated onchain to a programmed delivery and execution. However, if the  
 assets in quetion are offchain, parties involved may execute on their own.  
-Even in the latter situation, Antshare could have cut off the red tape of  
+Even in the latter situation, Antshares could have cut off the red tape of  
 signing and storing large sum of papers. Also, digital signatures will ensure  
 the non-repudiation of the contracts.
 
 ###1.3.5 Others
 
 
-Antshare users could issue their own assets, including credit points, shares of  
+Antshares users could issue their own assets, including credit points, shares of  
 a fund and property certificates, etc. Further, the e-contract funcionality  
-of Antshare is suited for storage of evidence and financial contracts while  
+of Antshares is suited for storage of evidence and financial contracts while  
 the decentralized exchange function could be applied for commodity and foreign  
 exchange markets.
 
@@ -177,10 +177,10 @@ If the accounting mechanism of the blockchain were to be designed for simple
 transactions that are with certainty, without discretion and accountable by  
 cryptographic evidence, greater efficiency could be achieved in lieu of a complete decentralization.
 
-Bookkeepers of Antshare enjoy much lesser power than Bitcoin miners. In this context,  
+Bookkeepers of Antshares enjoy much lesser power than Bitcoin miners. In this context,  
 bookkeeping becomes exactly a simple 
 transaction.  
-With this design, Antshare is capable of a settlement window of about 15 seconds.
+With this design, Antshares is capable of a settlement window of about 15 seconds.
 
 ###1.4.2 Settlement Blockchain vs. Log Blockchain 
 
@@ -190,9 +190,9 @@ Bitcoin Blockchain, you have to wait for 10 minutes to have a successful bid
 placed (not deal). Moreover, the fees you have to pay for a bid is higher than  
 the regular transfer fee.
 
-Antshare, on the contrary, is designed as a Settlement Blockchain. That is to say,  
+Antshares, on the contrary, is designed as a Settlement Blockchain. That is to say,  
 log transactions like bids and cancels will not be written onto the blockchain.  
-Antshare Blockchain is solely for registering transactions within which asset changes take place.  
+Antshares Blockchain is solely for registering transactions within which asset changes take place.  
 Settlement Blockchains, sacrificing some non-essential information logs, could achieve  
 better throughput, flexibility and user experience. Also, deprived from it, a brand-new type  
 of decentralized transaction mode we call Super-Conducting Transaction emerged.
@@ -206,20 +206,20 @@ created a financial system parallel to the existing ones in the real world. But 
 parallel systems are difficult to bridge real-world assets. Stock equities and creditor claims  
 bound by real-world laws are difficult to be bridged onchain with compliance.
 
-The target clientele of Antshare is the entire existing Internet-financial eco-system,  
+The target clientele of Antshares is the entire existing Internet-financial eco-system,  
 so large sum of real-world financial assets will be bridged onchain. On that account,  
-the design of Antshare has taken into consideration of compliance issues, and has  
+the design of Antshares has taken into consideration of compliance issues, and has  
 defined itself as a blockchain financial system bridging the real-world.
 
 <a name="d">  
-##1.5 Characteristics of the Antshare 
+##1.5 Characteristics of the Antshares 
 </a>
 
 ###1.5.1 Bridging Real-World Finance with Compliance 
  
-Antshare is after the compatibility with the real world.
+Antshares is after the compatibility with the real world.
 
-Antshare provides Chinese-law-recognized identity authentication solutions for both  
+Antshares provides Chinese-law-recognized identity authentication solutions for both  
 individual and corporate users. Digital signatures of the authenticated accounts will be  
 recognized and protected by the *Law of Digital Signature* of China, and function as  
 regular signs and seals. It is worth noting that identity Authentication is optional, not mandatory.
@@ -229,10 +229,10 @@ so they are recognized and protected by the *Contract Law* of China.
 
 ###1.5.2 Decentralized "Super-Conducting" Transactions 
 
-Superconducting transaction is a unique feature of Antshare. Users will be able to have  
+Superconducting transaction is a unique feature of Antshares. Users will be able to have  
 an experience greater than what centralized exchanges could offer, and concludes decentralized  
 transactions. Also, users do not need to deposit in advance to place bids. When deals are made,  
-exchanges will broadcast them on the Antshare network before they are written onchain.
+exchanges will broadcast them on the Antshares network before they are written onchain.
 
 For example, a user A sells equities of a certain company via the superconducting transaction.  
 User A does not need to deposit the equities into the exchange in advance. He signs the bid  
@@ -258,10 +258,10 @@ the Chinese A-share market.
 Ordinary users are not necessarily ANS/ANC holders. And there are two "passwords"  
 for query and payment respectively.
 
-Tradings on the Antshare are performed via superconducting exchanges. AntCoins are not  
+Tradings on the Antshares are performed via superconducting exchanges. AntCoins are not  
 charged for bids and cancels. When a deal is made, the exchange will pay the ANC for  
 writting information onchain. This experience is just like traditional stock markets in that  
-users do not necessarily hold ANS/ANC. Moreover, by design of the Antshare protocol, the client  
+users do not necessarily hold ANS/ANC. Moreover, by design of the Antshares protocol, the client  
 of the software adopts two passwords (private keys), one for query and the other for payment.  
 This provides a user experience similar to traditional e-banks, reducing the learning cost of users  
 while maintaining sound security.
@@ -270,26 +270,26 @@ while maintaining sound security.
 ###1.6 Legal and Regulatory Compliance 
 </a>
 
-A universal natural currency capable of payment and pricing does not exist in the Antshare;  
-rather, fiat currencies like the RMB are introduced through gateways. Antshare itself is NOT  
+A universal natural currency capable of payment and pricing does not exist in the Antshares;  
+rather, fiat currencies like the RMB are introduced through gateways. Antshares itself is NOT  
 a digital currency, but a blockchain protocol, eliminating currency-related legal issues and  
 excluding it from the definition of a digital currency in the *Notification on Preventing the Risks  
-Posed by the Bitcoin* published by 5 ministries of China. Antshare, by its nature,  
+Posed by the Bitcoin* published by 5 ministries of China. Antshares, by its nature,  
 can enter into cooperation with banks and third-party payment providers.
 
-Individual and institutional users of Antshare could perform real-name authentication through  
-government-authorized CAs. Also, stock equity registration on the Antshare is signed with  
+Individual and institutional users of Antshares could perform real-name authentication through  
+government-authorized CAs. Also, stock equity registration on the Antshares is signed with  
 the digital signatures of real-name authenticated companies. Every trade and transfer of equities  
 will be signed by the transferor, the transferee and the issuing body. This is to say,  
 before every transfer and trade of equities, the issuing company who shall later be engaged  
 in the signing, will be obligated to ensure the trade is in compliance with the *Company Law*,  
 concerning consent from at least half of the original shareholders, pre-emptive rights, and  
-limit on the number of shareholders. Transfer and trade of equities on the Antshare is essentially  
+limit on the number of shareholders. Transfer and trade of equities on the Antshares is essentially  
 an e-contract digitally signed by parties involved.
 
-Antshare has built-in KYC and AML APIs. Third-party payment providers, banks and other financial  
-institutions may utilize the Antshare protocol with compliance. For the sake of lost private keys,  
-Antshare has an asset-retrieving mechanism in place, i.e. even if you lose the private key to a  
+Antshares has built-in KYC and AML APIs. Third-party payment providers, banks and other financial  
+institutions may utilize the Antshares protocol with compliance. For the sake of lost private keys,  
+Antshares has an asset-retrieving mechanism in place, i.e. even if you lose the private key to a  
 certain address, assets within it are still retrievable without helps from a third party.
 
 <a name="f">
@@ -328,7 +328,7 @@ a 2-of-2 multisig address. For these 2 public keys, the one lesser in value will
 payment public key while the other one the query public key. With the corresponding private key  
 (query private key), the holder may access information on the balance and history that is  
 in control of the account. With both private keys, the holder may control the assets that  
-are in control of the account. With Antshare's privacy address solution, users could have a  
+are in control of the account. With Antshares's privacy address solution, users could have a  
 permanent account address for payment information and list it in the public without jeopardizing the privacy.
 
 In the design of the wallet client, query private key and payment private key could be encrypted  
@@ -345,7 +345,7 @@ authentication, users shall provide public keys and identity papers with private
 When checked, CA will issue a digital certificate to the user that had been signed by the CA and  
 includes the user's public keys and identity information. This very digital certificate proves  
 the correlation between the public key(s) and the identity of the user. (See Figure 1)  
-With Antshare, users sign with the corresponding private key. This signature is within the  
+With Antshares, users sign with the corresponding private key. This signature is within the  
 defition of a "reliable digital signature" of the *Law of Digital Signature* of China, making them  
 legally enforceable. (See Figure 2)
   
@@ -360,7 +360,7 @@ finds no correlation to the public key.
 ##2.3 Privacy Protection－Open Address vs. Privacy Address 
 </a>
 
-Data openness seems to contradict with privacy protection. However, Antshare tackles this issue  
+Data openness seems to contradict with privacy protection. However, Antshares tackles this issue  
 with a multisig-based Stealth Address privacy address protection soluition. When using a privacy  
 address, no one will be able to learn about the identities of the parties involved other than themselves.
 
@@ -369,7 +369,7 @@ between every other transaction does not exist. Even if someone send you multipl
 these transactions will be separated into multiple non-related addresses. Nobody other than  
 yourself could find out or prove that these addresses are in your control.
 
-Bitcoin has a BIP63 proposal on the Stealth Address solution. From there, Antshare had expanded it  
+Bitcoin has a BIP63 proposal on the Stealth Address solution. From there, Antshares had expanded it  
 with features like multisig and query private key, thus forming its own privacy address solution.  
 The details will be elaborated in another article.
 
@@ -377,30 +377,30 @@ The details will be elaborated in another article.
 #3 Assets 
 </a>
 
-Assets on the Antshare can be categorized into: a)Natural Assets and b)User Issued Assets.  
-Natural assets are the vehicles of Antshare protocol's internal rights and interests.  
+Assets on the Antshares can be categorized into: a)Natural Assets and b)User Issued Assets.  
+Natural assets are the vehicles of Antshares protocol's internal rights and interests.  
 While on the other hand, user issed assets are the vehicles of assets or rights&interests  
-beyond the Antshare protocol.
+beyond the Antshares protocol.
 
 ##3.1 Natural Assets 
 
-These include: AntShares and AntCoins.
+These include: Antshares and AntCoins.
 
-###3.1.1 AntShare (ANS)
+###3.1.1 Antshares (ANS)
 
-In total, 100 million AntShares would represent all of the ownership of the Antshare  
+In total, 100 million Antshares would represent all of the ownership of the Antshares  
 protocol. In the Genesis block, 100 million ANS will be created. Then, these ANS will be  
 distributed under certain plans. The total amount of ANS is capped. ANS provides rights  
 and interests like:
 
 a) Bookkeeper Election  
 b) Acquiring AntCoins as dividends  
-c) Voting power over major issues of the Antshare protocol
+c) Voting power over major issues of the Antshares protocol
 
 ###3.1.2 AntCoin (ANC)
 
 In total, there would be 100 million AntCoins, accurate to 10-8. ANC represents  
-the rights to use the Antshare protocol. ANC will be, under certain mechanism,  
+the rights to use the Antshares protocol. ANC will be, under certain mechanism,  
 distributed to ANS holders. ANC is capped as well.
 
 Distribution of ANC can be calculated as follow:
@@ -421,7 +421,7 @@ Any user can issue assets. Assets are generated through creation and distributio
  
 ###3.2.1 Currency 
 
-Antshare bridges external currencies through gateways.  
+Antshares bridges external currencies through gateways.  
 Transfer of currencies does not require the receiver signature.
 
 ###3.2.2 Stock Equities 
@@ -441,7 +441,7 @@ Custom-definition available for the creator of an asset.
 #4 Transactions 
 
 This refers to transactions within which rights and interests of assets,  
-or that of the Antshare protocol, change. Antshare's design covers many types  
+or that of the Antshares protocol, change. Antshares's design covers many types  
 of transactions. For every transaction, an input list, an output list and a signature  
 list and certain data associated with the transaction classification always exist.
 
@@ -479,7 +479,7 @@ the type of asset in question. The counterparty may confirm to accept(sign) or r
 Counterparties un-designated but an agent designated. The agent will be matching trades.  
 Superconducting transaction is about this kind of trading, whose data structure is like:  
  
-![ST_explained](https://raw.githubusercontent.com/wiki/AntShares/AntShares/images/ST_explained.png)
+![ST_explained](https://raw.githubusercontent.com/wiki/Antshares/Antshares/images/ST_explained.png)
 
 <a name="n">
 ##4.3 The Accounting-Related 
@@ -512,7 +512,7 @@ fee or not and how much in detail.
 ###4.4.2 Extra Service Charge 
 
 Extra Service Charge is the fee paid by AntCoins for advanced functionalities of the  
-Antshare Blockchain. For the time being, extra service charge is required for Asset Creation  
+Antshares Blockchain. For the time being, extra service charge is required for Asset Creation  
 and Registration for Bookkeeper Nominees. In the future, Altering, Writing-off and Freezing  
 of Assets may require extra service charge.
 
@@ -526,19 +526,19 @@ to all ANS holders proportional to their shares.
 
 ##5.1 The Blockchain 
 
-Antshare keeps records of data in a way similar to the Bitcoin Blockchain.
+Antshares keeps records of data in a way similar to the Bitcoin Blockchain.
 
 Blockchain can be seen as a ledger while every block is like a page of the ledger.  
 On every page, all transactions in a pre-set time window are included.
 
-For about every 15 seconds, a new block is generated on the Antshare Blockchain.  
+For about every 15 seconds, a new block is generated on the Antshares Blockchain.  
 Every new block comes after the one before it, forming a chain-like structure.  
 All transaction information within 15 seconds are included in that block, along with  
 other necessary index and validation information.
 
-Bellow show the block data structure of Antshare:  
+Bellow show the block data structure of Antshares:  
   
-![block_data_explained](https://raw.githubusercontent.com/wiki/AntShares/AntShares/images/Block_Data_Explained.png)
+![block_data_explained](https://raw.githubusercontent.com/wiki/Antshares/Antshares/images/Block_Data_Explained.png)
    
 A complete blockchain comprises of all transaction information since the Genesis block.  
 So, by executing all these transactions, you get all the status and ownership of  
@@ -546,23 +546,23 @@ currently existing assets.
 
 The decentralization nature of blockchain technology ensures the system to be strong  
 and secured. The Openness nature brings to the system transparency and auditability.  
-Antshare blockchain is capable of handling the equivalent amount of work of a traditional  
+Antshares blockchain is capable of handling the equivalent amount of work of a traditional  
 centralized database with much smaller costs.
 
 <a name="p">
 ##5.2 Consensus Mechanism－Neutral Bookkeeping 
 </a>
 
-Consensu mechanism is about how the nodes running the Antshare protocol reach consensus  
+Consensu mechanism is about how the nodes running the Antshares protocol reach consensus  
 on the status of the blockchain.
 
-Antshare, through ANS holders' voting, decides the choices of bookkeepers and the  
+Antshares, through ANS holders' voting, decides the choices of bookkeepers and the  
 number of them. The chosen bookkeepers shall reach consensus on the contents of  
 blocks and decide on the transactions they should include.
 
 ###5.2.1 Characteristics of Neutral Bookkeeping 
 
-The accounting mechanism of Antshare is called Neutral Bookkeeping.
+The accounting mechanism of Antshares is called Neutral Bookkeeping.
 
 PoW, PoS and DPoS are about "who has the right to do bookkeeping." While neutral  
 bookkeeping is about "how to limit the powers of bookkeepers". In such a consensus  
@@ -570,7 +570,7 @@ mechanism, bookkeepers can decide on whether or not to participate, but enjoy no
 power over transaction data alteration, manual exclusion of certain transactions  
 or manual ranking of them.
 
-With neutral bookkeeping, Antshare is capable of:
+With neutral bookkeeping, Antshares is capable of:
 a) a new block every 15 second, even 5 second after some optimization  
 b) a single bookkeeper cannot exclude a transaction from a block  
 c) every confirmation is done by all bookkeepers, 1 confirmation=full confirmation  
@@ -583,7 +583,7 @@ any number (11024) of nominees. We believe bookkeepers should be identity-authen
 so nominees would have to use other channels (say, a campaign website) to provide digital  
 certificates that can prove their true identity.
 
-Antshare shall collect all the votes in real time and have a list of bookkeepers and  
+Antshares shall collect all the votes in real time and have a list of bookkeepers and  
 a number of bookkeepers needed. The latter number is calculated through: rank all nominees  
 based on votes they receive, weighed by ANS holdings, pick out the 50% in the middle  
 and get an arithmetical average. When the elected bookkeerps are below the minimum threshold,  
@@ -598,7 +598,7 @@ get 1 vote respectively.
 </a>
 
 Before the generation of every new block, bookkeepers need to generate a block nonce  
-collectively. Antshare adopts Shamir's Secret Sharing Scheme for this delibration.  
+collectively. Antshares adopts Shamir's Secret Sharing Scheme for this delibration.  
 SSSS solution is generally used for sharing passwords. With SSSS solution, N pieces  
 of encrypted text can be generated through text S. And with K pieces of them, text S  
 can be reconstructed.
@@ -658,7 +658,7 @@ distributed to ANS holders in every block proportional to their part of the shar
 ##7.1 Exchange 
 
 ANS and ANC will be listed on centralized exchanges like Huobi, OKCoin, BTCC, BTC38  
-and so on. Or, they can be traded on the Antshare Blockchain in the form of  
+and so on. Or, they can be traded on the Antshares Blockchain in the form of  
 superconducting transactions. Exchanges spend too much on the deposits and withdrawls  
 of assets and currencies. Superconducting exchanges do not need to be engaged with  
 the delivery issue, thus cutting off operational costs significantly. See 1.3.2.
@@ -672,17 +672,17 @@ yet another economic drive for wallets to provide better wallet serive.
 ##7.3 CrowdFunding and P2P Finance 
 
 China's regulators had explicitly banned crowdfunding platforms from operating their own  
-stock equity exchanges. Instead, they can use Antshare as the management system. This meets  
+stock equity exchanges. Instead, they can use Antshares as the management system. This meets  
 the needs of transfer and trading from the users in compliance.  
-For the same reason, P2P Finance platforms could use Antshare as the creditor claims management system.
+For the same reason, P2P Finance platforms could use Antshares as the creditor claims management system.
 
 <a name="t">
 #8 Conclusion 
 </a>
 
-Antshare utilizes the Blockchain Technology to conduct registration, transfer, trading, clearing  
+Antshares utilizes the Blockchain Technology to conduct registration, transfer, trading, clearing  
 and settlement. By digitalizing assets, any real-world property right would become programmable.  
 With the atom-level trading and real-time delivery natures of the blockchain, the operational costs  
 of securities trading, along with its eco-chain, could be significantly shortened. We believe  
-that Antshare is not only overwhelmingly superior to traditioanl financial systems, it could create  
+that Antshares is not only overwhelmingly superior to traditioanl financial systems, it could create  
 a brand-new digitalized financial eco-system.
