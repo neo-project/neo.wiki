@@ -1,5 +1,7 @@
 ![wp_en cover](https://cloud.githubusercontent.com/assets/20634696/17281844/c1ff3cb4-57d1-11e6-91ef-5eb3e9635e8a.png)
 
+> A newer version of this paper is under revision, you may read [Whitepaper 1.1 Chinese](https://github.com/AntShares/AntShares/wiki/Whitepaper-1.1-Chinese) and [Whitepaper 1.1 English](https://github.com/AntShares/AntShares/wiki/Whitepaper-1.1-English)
+
 Introduction
 
 Charpter 1 Overview is a generalized description of Antshare, for all readers.
