@@ -79,7 +79,7 @@ oDelegated Proof by Stake: BitShare, Crypti, Lisk
 
 oUNL/Quorum Slice：Ripple, Stellar
 
-oPractical Byzantine Fault Tolerance：Antshares, Hyperledger Fabric
+oPractical Byzantine Fault Tolerance：Antshares(delegated Byzantine Fault Tolerance, or dBFT), Hyperledger Fabric
 
 **•Reaching distributed consensus on the historical data with hashing algorithm**
 
