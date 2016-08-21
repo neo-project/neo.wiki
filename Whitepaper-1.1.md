@@ -140,8 +140,7 @@ We could conclude that the One Man mode chooses Anonymity, and is trust-free on 
 
 The core functions of a currency can be summed as: a) medium of exchange, b) bookkeeping unit and c) value storage. Crypto-currencies like bitcoin could deliver a sound function as the medium of exchange, i.e. users may transfer assets globally via bitcoin. However, inflexible supply of crypto-currencies makes them highly volatile in price and jeopardizes their capacity to function as bookkeeping units and value storage. BitShare and Nubits tried to be designed as stable cryptos that are anchored with fiat currencies. But their narrow application speaks for their failure.
 
-This is to say, while ANS is the stake and ANC is the gas, fiat currency can be directly used as currency on the  
-Antshares Blockchain.
+This is to say, while ANS is the stake and ANC is the gas, fiat currency can be directly used as currency on the Antshares Blockchain.
 
 **The Division of Labor of Nodes and their Professionalization**
 
