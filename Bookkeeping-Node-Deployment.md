@@ -165,11 +165,13 @@ Wallet Password required to initiate. If successful, the 4 nodes will commence t
 
    `exit` To exit the program 
 
-2. Checking Node Info.
+2. Checking Node Info. 
+
    `show node` Shows currently linked node addresses and ports 
 
    `show state` Shows current blockchain synchronization status
-3. Wallet Operations
+3. Wallet Operations 
+
    `create wallet <path>` Creates wallet files 
 
    `open wallet <path>` Opens wallet files 
