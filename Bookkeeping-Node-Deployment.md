@@ -86,7 +86,7 @@
 A private Antshares Blockchain requires at least 4 servers to deploy with the same aforementioned system requirements. Each server corresponds to one bookkeeping node. The configuration is as the following:
 
 + server:
-192.168.1.1
+192.168.1.1  
 192.168.1.2  
 192.168.1.3  
 192.168.1.4
@@ -159,14 +159,21 @@ Wallet Password required to initiate. If successful, the 4 nodes will commence t
 
 ###Command Guide
 1. Command Lines  
-   `version` Shows current version of the software
-   `clear` Clears the screen
-   `exit` To exit the program
+   `version` Shows current version of the software 
+
+   `clear` Clears the screen 
+
+   `exit` To exit the program 
+
 2. Checking Node Info.
-   `show node` Shows currently linked node addresses and ports
+   `show node` Shows currently linked node addresses and ports 
+
    `show state` Shows current blockchain synchronization status
 3. Wallet Operations
-   `create wallet <path>` Creates wallet files
-   `open wallet <path>` Opens wallet files
-   `list account` Lists all accounts in a wallet
+   `create wallet <path>` Creates wallet files 
+
+   `open wallet <path>` Opens wallet files 
+
+   `list account` Lists all accounts in a wallet 
+
    `list address` Lists all contract addresses in a wallet
