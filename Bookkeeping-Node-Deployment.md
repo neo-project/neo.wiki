@@ -1,7 +1,7 @@
 ###Antshares Blockchain Bookkeeping Node Deployment on Windows Server
 
 1. System
-  + CPU: Dual-Core
+  + CPU: Dual-Core+
   + RAM: 4G+
   + Bandwidth: 5M+
   + OS: 
