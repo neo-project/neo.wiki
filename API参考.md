@@ -11,6 +11,7 @@ dotnet AntSharesDaemon.dll /rpc
   "ApplicationConfiguration": {
     "DataDirectoryPath": "Chain",
     "NodePort": 10333,
+    "UriPrefix": [ "http://*:10332" ],
     "SslCert": "ssl.pfx",
     "SslCertPassword": "password"
   }
