@@ -4,7 +4,18 @@
 dotnet AntSharesDaemon.dll /rpc
 ```
 
-若要通过HTTPS访问RPC服务器，需要在启动节点前修改配置文件`config.json`，并设置域名、证书和密码。
+若要通过HTTPS访问RPC服务器，需要在启动节点前修改配置文件`config.json`，并设置域名、证书和密码：
+
+```
+{
+  "ApplicationConfiguration": {
+    "DataDirectoryPath": "Chain",
+    "NodePort": 10333,
+    "SslCert": "ssl.pfx",
+    "SslCertPassword": "password"
+  }
+}
+```
 
 RPC服务器启动后，会监听TCP端口，默认端口为10332（测试网络的端口为20332）。
 
