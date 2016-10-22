@@ -11,7 +11,7 @@ To access rpc server via https, you need to modify the config document `config.j
   "ApplicationConfiguration": {
     "DataDirectoryPath": "Chain",
     "NodePort": 10333,
-    "UriPrefix": [ "http://*:10332" ],
+    "UriPrefix": [ "https://*:10331" ],
     "SslCert": "ssl.pfx",
     "SslCertPassword": "password"
   }
