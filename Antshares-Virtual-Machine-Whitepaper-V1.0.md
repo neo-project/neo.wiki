@@ -20,3 +20,42 @@ As the earliest blockchain system, Bitcoin has a VM at its bottom layer supporti
 Due to the UTXO mechanism of Bitcoin, every transaction can be validated and confirmed independently without maintenance to the general status. It can be seen as a stateless mechanism. Therefore only basic running logics are required for the Bitcoin VM to support, partial or general status maintenances are not concerned. We can hence call it a light-weight VM with relatively high running performance.  
 
 Only limited opcode logics are supported in the Bitcoin VM, not constituting a Turing-Complete logic system. It has no compiling support for advanced languages either, just opcode. This in fact hinders the popularization of smart contracts/scripts.  
+
+## 2.2 Ethereum Virtual Machine  
+
+Ethereum is a platform for smart contracts, thus it provides a "heavier" VM: the Ethereum Virtual Machine, or EVM. EVM, by design, is a lot like Java VM. It also modified several advanced languages to writing smart contracts. The most commonly used one is solidity, a Javascript-based modified limited grammer set. Advanced languages are converted into command languages via a compiler and runs in the VM. The bottom layer for the commands is still a stack frame, in then out. The general running environment is an independent sandbox. Besides, Ethereum has a very different account balance mechanism than that of the Bitcoin, so the recording of account status updates becomes necessary. The execution of each smart contract could cause an update in the general status. VMs also need to be integrated with a status update and maintenance mechanism.  
+
+Being a advanced-language-supported and status-maintenance-supported sandbox is the very reason for influences on  performance when multiple functionalities are supported. EVM to this date has a rather weak performance, and according to the roadmap, the complicated high volume computings (such as sig-validation and hashes) will be realized by utilizing outside codes, which makes the complete architectural design the EVM look redundant.  
+
+## 2.3 Fabric and VM  
+
+Fabric is an incubation project under the Hyperledger project. As a different distributed ledger architecture, its targeted scenarios are focused on consortium chains. Fabric has a chapter called *Fabric and VM* in its tech files, rather than something like "Fabric's VM". This is because, technically speaking, Fabric has no VM. It's not that Fabric is not using a VM, but the fact being Fabric did not develop and build its own VM. Fabric uses existing products on the market in "Dockers".  
+
+The customized logics on Fabric are realized by Chaincode. Well Chaincode is something similar to scripts in Bitcoin and smart contracts in Ethereum. Chaincode can be written with Go, and have its code directives deployed on the blockchain. When it is really being commanded, the codes can run in a Docker. The environment of Chaincode is also a sandbox. Though Fabric has a UTXO system similar to Bitcoin, it still has records of the general status. And each Chaincode has its own specific information recording area. It is not a stateless mechanism.  
+
+This kind of VM mechanism utilizes existing Docker and advanced languages, which grant it with fair flexibility and low learning cost. But on the other hand, this mechanism cost the platform the control to the running logics to the VM. It is hard to limit the functionalities of a contract, hard to control the stopping issue of contracts; and it cannot conduct accurate assessment to the computing resources being consumed by the contract. Different hardwares on each node and real-time loads will cause impacts to the running of VM, causing a lot of uncertainty.  
+ 
+Most importantly, when Chaincode is using uncertained logics internally (such as generating PRN), different nodes on the blockchain will have different computing results, causing trouble for consensus. In this case, another complicated mechanisms have to be introduced to exclude uncertained logics, which is a loss in performance. Moreover, universal dockers cause the platform difficulties in streamlining the performance of the VM for a blockchain.  
+
+## 2.4 Blockchain VM Analysis  
+
+By analysing the different VMs in different blockchains, we now discovered the distinctive pros and cons of each VM. Bitcoin VM is light, clear and with a good performance. But it has limited support for advanced languages, status maintenance and Turing-Completeness. Ethereum has a more complete VM, but its architecture is more of a limit: either be bottlenecked with performance within the architecture, or utilize outside codes but breaking the original design. Fabric has an interesting strategy, providing flexibility of choosing existing VM dockers and languages on the market. But it losses control to the VM and to certainty. Meanwhile, sandboxed VM has limitations over performance as well.  
+
+Naturally enough, we are faced with a question: Is it possible to have a new design that has the all the pros of the aformentioned VMs?  
+
+Of course, an absolute perfection absolutely exists in nowhere, otherwise why would we have such differentiation. But we can start with a design that has all the aforementioned pros under certain scenarios.  
+
+After thorough comparision and analysis, Antshares VM's design has taken special attention to the following:  
+)faster execution, better performance  
+)better logic control (Turing-Complete)  
+)support to advanced languages  
+)more flexibility in ledger data interation and status maintenance  
+)expandable offchain data interaction and integration  
+)can be a universal VM for various blockchains
+
+Based on the aformentioned principles, along with highlights in other VMs, we have designed and developed the first generation Antshares VM. Now Let's look closely at the Antshares VM.  
+
+# **3. Antshares VM Design**  
+
+## 3.1 VM Architecture
+![Antshare VM Breakdown](http://i.imgur.com/DbZ8Erm.png)
