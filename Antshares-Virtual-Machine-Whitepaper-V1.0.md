@@ -59,3 +59,70 @@ Based on the aformentioned principles, along with highlights in other VMs, we ha
 
 ## 3.1 VM Architecture
 ![Antshare VM Breakdown](http://i.imgur.com/DbZ8Erm.png)
+
+Core components of the VM include:
+
+**An Opcode VM with built-in opcodes**
+
+Opcode VM reads the opcodes input and analyzes the commands to implement logics. Different operations and calls to externals can be achieved with different opcodes.
+
+**Stack-based mechanism**
+
+Commands and the variables in their execution are achieved by a stack-based structure. Certain commands push the data in the Opcode to the stack and pull them in the following operations.
+
+**Custom integrated API**
+
+Certain commands can intereact with external data and operation via integrated APIs. Developers may employ custom operations or intereact with external data in the VM via certain APIs.
+
+## 3.2 Technical Highlights of the Architecture
+
+**Insturction sets implementation of the business logics or smart contracts**
+
+Business logics or smart contracts are achieved and executed via instruction sets, supporting Turing-complete logic implementations without extra language environment. This enables a lighter and more efficient running.
+
+**Support to different blockchains or external applications**
+
+Via external ports, different blockchains and applications may access the VM.
+
+**Support to multiple advanced languages via compilers/interpreters**
+
+Via compilers/interpreters, the switch between advanced languages and opcodes can be achieved, supporting business logics or smart contracts in different languages with more flexibility. For example, via Javascript compiler, developers may write smart contracts in Javascript while the compiler shall interprete it into opcodes for the Antshares VM.
+
+## 3.3 VM Built-in Opcode Types
+
+Opcode commands built in the VM support functionalities like computation, logic control, cryptography and systemic calls. This is a Turing-complete instruction set. The major command types are:
+
+Flow Control: Program flow control and system/app calls
+
+Stack Operation
+
+Bitwise Logic
+
+Arithmetic
+
+Crypto Calls: triggers calls on various cryptographic algorithms
+
+Array
+
+String 
+
+Constant: for certain rule sets
+
+## 3.4 Some Important Opcodes
+OP_SYSCALL: Call external integrated ports. 
+OP_APPCALL: Call scripts to execute in the VM.
+OP_CHECKSIG: Sign and validate calling external crypto algorithms.
+OP_CHECMULTIKSIG: Multi-sig validate calling external crypto algorithms.
+
+## 3.5 Design of the VM External Integrated Ports
+ApiService
+
+Defines external integrated method calls and achieves Invoke method. Call with opcode OP_SYSCALL.
+
+Invokes: external call 
+
+Para "method": name of the external method
+
+Para "ScriptEngine": integrated instruction set engine
+
+Return: True/Flase
