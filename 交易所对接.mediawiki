@@ -1,0 +1,122 @@
+
+== 常用文档 ==
+
+*[https://github.com/AntShares/AntShares/wiki/%E7%99%BD%E7%9A%AE%E4%B9%A6-1.1 小蚁白皮书 1.1]
+*[https://github.com/AntShares/AntShares/wiki/%E8%AE%B0%E8%B4%A6%E8%8A%82%E7%82%B9#%E5%B0%8F%E8%9A%81%E5%8C%BA%E5%9D%97%E9%93%BE%E8%AE%B0%E8%B4%A6%E8%8A%82%E7%82%B9%E5%9C%A8-linux-%E4%B8%AD%E9%83%A8%E7%BD%B2 在 Linux 中部署小蚁节点]
+*[https://github.com/AntShares/AntShares/wiki/%E8%AE%B0%E8%B4%A6%E8%8A%82%E7%82%B9#%E5%B0%8F%E8%9A%81%E5%8C%BA%E5%9D%97%E9%93%BE%E8%AE%B0%E8%B4%A6%E8%8A%82%E7%82%B9%E5%9C%A8-windows-server-%E4%B8%AD%E9%83%A8%E7%BD%B2 在 Windows Server 中部署小蚁节点]
+*[https://github.com/AntShares/AntShares/wiki/API%E5%8F%82%E8%80%83 小蚁节点的API参考]
+
+
+== 常规流程 ==
+#在服务器中部署小蚁节点
+##在服务器中安装 .net core
+##在服务器中安装 AntsharesDaemon
+#使用 AntsharesDaemon CLI 的命令完成以下工作
+##创建钱包
+##批量生成地址
+#开发程序完成以下功能
+##使用钱包的API（getblock方法）监控新区块
+##根据交易信息完成用户充值
+##存储和交易所有关的交易记录
+#交易所网站上的其它常规对接工作
+
+== AntsharesDaemon 简介 ==
+AntsharesDaemon 是为开发者提供的命令行客户端（钱包），开发者有两种方式和它进行交互：
+*使用 CLI（命令行界面）的命令，如创建钱包，创建地址等。
+*通过程序的 RPC 请求，如向指定地址转账，获得指定高度的区块信息，获得指定的交易等。
+
+AntsharesDaemon 下载地址：
+
+[https://github.com/AntShares/AntSharesCore/releases github.com/AntShares/AntSharesCore/releases]
+
+AntsharesDaemon 有以下三个功能：
+
+1、每个小蚁节点都可选的提供了一套API接口，用于从节点获取区块链数据，使得开发区块链应用变得十分方便。接口通过 [http://www.jsonrpc.org/specification JSON-RPC] 的方式提供，底层使用HTTP/HTTPS协议进行通讯。
+
+:要启动一个提供 RPC 服务的节点，可运行以下命令启动 RPC 服务，打开 cmd，进入 AntSharesDaemon 程序所在目录后输入
+
+:dotnet AntSharesDaemon.dll /rpc
+
+:[https://github.com/AntShares/AntShares/wiki/API%E5%8F%82%E8%80%83 AntsharesDaemon API参考] 
+
+2、它是一个命令行的钱包，你可以通过命令行与其交互，操纵你的资产，基本功能有：创建钱包、打开钱包、重建钱包索引、显示所有账户、显示所有地址、显示所有资产、创建地址、导入导出私钥、发送资产等。启动方式为：打开 cmd，进入 C:\AntsharesDaemon 目录后输入
+
+:dotnet AntSharesDaemon.dll  
+
+:查看所有命令：进入 AntsharesDaemon 程序后输入
+
+:help  
+
+3、它包含一个共识机制，可以开启 Consensus 与其它节点达成共识
+
+:开始共识的方式：进入 AntsharesDaemon 程序后输入
+
+:start consensus   
+
+:*注：参与共识首先要通过投票选举成为小蚁区块链的记账人。
+
+== 功能实现 ==
+
+'''创建钱包'''
+
+交易所需要一个在线钱包管理用户充值地址，可以用 AntsharesDaemon 或 AntSharesUI 创建钱包，两个程序创建的钱包文件是通用的。
+
+程序：AntsharesDaemon
+
+方法：输入命令 create wallet <path> 其中 <path> 为钱包路径及名称，扩展名任意。 如 create wallet mywallet.db3。然后设置钱包密码即可。
+
+程序：AntSharesUI 
+
+方法：在菜单中，点击“钱包”，“创建钱包数据库”，然后选择钱包文件保存位置，然后设置钱包密码。
+
+其它有关钱包的操作也可以使用 AntsharesDaemon 或 AntSharesUI 进行。
+
+'''生成充值地址'''
+
+充值地址一般的生成方式有两种
+
+#用户第一次充值（小蚁股/小蚁币）时，程序动态创建小蚁地址。优点：不用人工定期创建地址；缺点：需要交易所额外开发，工作量比较大。
+#交易所提前创建一批小蚁地址，并在用户第一次充值（小蚁股/小蚁币）时，给用户分配一个小蚁地址。优点：快速对接，不用开发；缺点：当地址不足时需要人工创建小蚁地址。
+
+建议交易所采用 '''第二种''' 方法以便快速对接。
+
+使用 AntsharesDaemon 批量创建地址的方法：
+
+通过 CLI 的 create address [n = 1] 命令，方括号为可选参数，默认值为 1，如果要一次创建100个地址，需要输入 create address 100
+
+'''用户充值及交易记录'''
+
+关于用户充值，交易所需要了解以下内容：
+
+*小蚁区块链只有一条主链，没有侧链，不会分叉，也不会有孤立区块。
+
+*所有记录在小蚁区块链中的交易都是不可篡改的，即一个确认就代表充值成功。
+
+*钱包中的某个地址金额变化不会有通知，钱包暂时没有接口查询某个地址的所有交易。
+
+*一般来讲交易所的充值地址里的余额并不等于用户在交易所上的余额，因为在转账或提现时小蚁钱包会从一个或多个地址中找到即能满足需求又是使用总输入最小的零钱作为本次交易的输入，并不能将指定的地址的零钱作为交易输入（除非交易所重写了小蚁钱包的部分代码使其满足自身需求）。
+
+*小蚁地址中不止小蚁股（ANS）和小蚁币（ANC）两种资产，可以有 n 多种用户自己发行的资产（如股权、Token等），交易所记录用户充值时要判断充值资产的资产类型，不要把其它资产的充值当成小蚁股或小蚁币，也不要把小蚁股和小蚁币的充值弄混。
+
+*小蚁钱包是一个全节点，要保持在线才能同步区块，可以通过 CLI 的 show state 查看区块同步状态，左侧为本地区块高度，右侧为节点区块高度。
+
+关于第3点交易所需要做以下事情：
+
+交易所需要写代码监控每个区块的每个交易，在数据库中记录下所有和交易所有关的交易。如果有充值交易就要修改数据库中的用户余额。
+
+详细介绍：利用 AntsharesDaemon 的 API 中的 getblock <index> 方法，该方法中的 <index> 为区块索引（区块索引 = 区块高度 = 区块数量 - 1），请求后会返回对应的区块信息，返回内容为 Json 格式。
+
+该区块的区块信息中包含了交易输入和交易输出，交易所需要记录下所有和自己所有关的交易，作为用户充值提现的交易记录，如果发现在交易的输出中有属于交易所的地址，则要修改数据库中 充值地址为该地址的用户 的小蚁股或小蚁币的余额。
+
+'''提现'''
+
+提现大体上要完成以下几个操步骤：
+*记录用户提现记录，修改用户账户余额
+*（可选）客服处理提现申请
+*向用户提现地址发送交易
+*等待区块链确认，确认后将提现记录标志为提现成功
+
+其中第三步的操作方法如下：
+
+利用 AntsharesDaemon 的 API 中的 sendtoaddress <asset_id> <address> <value> 方法， 该方法中的 <asset_id> 为资产ID， <address> 为提现地址， <value> 为提现金额。
+:*注：此处的 <value> 为实际金额，并非乘以10^8后的金额。
