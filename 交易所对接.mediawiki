@@ -46,6 +46,7 @@ AntsharesDaemon 有以下三个功能：
 :查看所有命令：进入 AntsharesDaemon 程序后输入
 
 :help  
+:[https://www.antapp.tech/static/protocol.jpg 图片]
 
 3、它包含一个共识机制，可以开启 Consensus 与其它节点达成共识
 
