@@ -136,7 +136,7 @@ AntsharesDaemon 有以下三个功能：
 
 其中第三步的操作方法如下：
 
-利用 AntsharesDaemon 的 API 中的 sendtoaddress <nowiki><asset_id> <address> <value></nowiki> 方法， 该方法中的 <nowiki><asset_id></nowiki> 为资产ID， <nowiki><address></nowiki> 为提现地址， <nowiki><value> </nowiki>为提现金额。交易发送后会返回 Json 格式的交易详情，可以从中提取到交易 ID 记录在数据库中。
+首先先要在 AntsharesDaemon 中用 open wallet <nowiki><path></nowiki> 命令打开钱包（下面的操作要在打开钱包后才可以进行），然后利用 AntsharesDaemon 的 API 中的 sendtoaddress <nowiki><asset_id> <address> <value></nowiki> 方法， 该方法中的 <nowiki><asset_id></nowiki> 为资产ID， <nowiki><address></nowiki> 为提现地址， <nowiki><value></nowiki> 为提现金额。交易发送后会返回 Json 格式的交易详情，可以从中提取到交易 ID 记录在数据库中。
 
 *注：此处的 <nowiki><value></nowiki> 为实际金额，并非乘以10^8后的金额。
 
