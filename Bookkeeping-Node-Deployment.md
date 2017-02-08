@@ -79,46 +79,46 @@
     `dotnet AntSharesDaemon.dll` activates one bookkeeping node  
     `dotnet AntSharesDaemon.dll /rpc` activates one bookkeeping node with rpc server
 
-###小蚁区块链记账结点Docker部署
+###Antshares Bookkeeping Node Deployment in Docker
 
-* docker 安装请参考网页：
+* docker installation see：
 
  `https://www.docker.com/products/overview`
 
-* 下载docker二进制程序安装包
+* download docker installation pack
  
  `curl -fsSLO https://get.daocloud.io/docker/builds/Linux/x86_64/docker-1.12.1.tgz`
 
-* 安装docker
+* install docker
  
  `sudo tar --strip-components=1 -xvzf docker-1.12.1.tgz -C /usr/local/bin`
 
-* 用daemon模式启动docker
+* run docker in daemon mode
 
  `/usr/local/bin/dockerd`
 
- 如果报错："Your kernel does not support cgroup memory limit"，是因为cgroup没有在宿主机上挂载，编辑 /etc/fstab，增加一行"none /sys/fs/cgroup cgroup defaults 0 0"
+ if you see "Your kernel does not support cgroup memory limit", the reason could be cgroup not be mounted on the host, edit /etc/fstab, and add "none /sys/fs/cgroup cgroup defaults 0 0"
 
-* 加载 antsharesdaemon 镜像文件，带dotnet运行环境（请从官网云盘下载：https://pan.baidu.com/s/1jI0TIJW#list/path=%2FDocker ）
+* load antsharesdaemon img with dotnet environment(download from our cloud drive: https://pan.baidu.com/s/1jI0TIJW#list/path=%2FDocker)
   
  `sudo docker load < docker_image_antsharesdaemon.tar`
 
-* 运行 antshares/antsharesdaemon 镜像
+* run antshares/antsharesdaemon img
   
  `sudo docker run -it -p 10332:10332 -p 10333:10333 antshares/antsharesdaemon`
  
- 其中-p为端口映射指令，10333为记账节点端口，10332为RPC服务端口，可在镜像中config.json与protocol.json文件里对端口进行修改。可在系统中使用指令"sudo docker port $CONTAINERID"查看端口映射情况。
+ -p is the port mapping instruction, 10333 is the port for the bookkeeping node, 10332 is the RPC service port, you can change the port in the config.json and protocol.json files of the image. You can use instruction "sudo docker port $CONTAINERID" to check the mapping of the ports.
 
-* 进入目录 /home/antshares/AntSharesDaemon
+* enter /home/antshares/AntSharesDaemon
 
-* 编辑配置文件 config.json，DataDirectoryPath表示区块数据存储目录，NodePort表示客户端端口号
+* edit config.json, note that DataDirectoryPath stands for blockchain data directory, NodePort is the port number of the client.
 
-* 编辑配置文件 protocol.json，Magic表示协议标识，CoinVersion用于控制地址的第一个字母，StandbyMiners表示默认记账人公钥列表，SeedList代表种子结点列表
+* edit protocol.json, Magic stands for protocol identifier, CoinVersion to control first letter of an address, StandbyMiners stands for default bookkeeper public key list and SeedList for seed nodes list.
 
-* 通过 dotnet 开启记账结点，并打开 rpc 服务
+* Initiate Bookkeeping node by dotnet and enable rpc service
  
  `dotnet AntSharesDaemon.dll /rpc`
 
-(如果报错 KeyNotFoundException，很有可能是修改配置前已经运行过一次Miner结点了，解决的方法是将/Miner目录下的/Chain目录删除后再运行)
+(if you see KeyNotFoundException, probably Miner node had run once before config change. You can delete directory /Chain under /Miner and run again to solve this.)
 
 
