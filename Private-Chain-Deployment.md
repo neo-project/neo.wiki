@@ -43,70 +43,69 @@ Detailed Info. as follows:
 | **Private Key** | L2bqrxNQeWzXjC83ALZU6ipsAAtwDUvD5MHGRJwwHfKtVpLmfJBR |
 | **Public Key** | 03dc1d4b35a0d7a72b167cc650bc0c61ecbbf7a83595a956dd88369853cf8cd415 |
 
-结构如下：
+structured as follows:
 ![image](https://www.antapp.tech/static/OnchainDNA_PrivateChain.jpg)
 
-在 Windows Server或Linux 中部署小蚁私有链  
+deploy Antshares Private Chain on Windows Server or Linux  
 
-1. 将节点文件及钱包文件拷贝至4台服务器中，解压节点文件，找到配置文件protocol.json(...\AntSharesCore\AntSharesDaemon\protocol.json)
-2. 更改magic值(Magic)
-3. 更改后备记账人(StandbyMiners)
-4. 更改种子节点IP信息(SeedList)
-如下图：
+1. Copy node files and wallet files to 4 servers, decompress the node files and find the config file protocol.json(...\AntSharesCore\AntSharesDaemon\protocol.json)
+2. change the value of magic(Magic)
+3. change the standingby bookkeepers(StandbyMiners)
+4. change the IP info of the seed nodes(SeedList)
+as follows:
 ![image](https://www.antapp.tech/static/protocol.jpg)
-5. 运行命令开启节点（同时开启rpc服务）
+5. run the following to initiate（and enable rpc services）
 `dotnet AntSharesDaemon.dll /rpc`
-6. 在四台服务器中分别打开钱包  
+6. open wallet on 4 servers  
  
-| 服务器    |   命令  |
+| Server    |   Command  |
 | ------    |:----|
 | 192.168.1.1 | open wallet /home/antshares/wallets/1.db3 |
 | 192.168.1.2 | open wallet /home/antshares/wallets/2.db3 |
 | 192.168.1.3 | open wallet /home/antshares/wallets/3.db3 |
 | 192.168.1.4 | open wallet /home/antshares/wallets/4.db3 |  
 
-7.开启共识  
-打开钱包后开启共识 `start consensus`
+7.Initiate the Consensus 
+Open the wallet and initiate the consensus `start consensus`
 
-如果上述操作成功，那么此时4个节点便会开始共识过程，即开始挖矿，如下图：   
+should the above being successful, the 4 nodes shall now begin the consensus (or start mining), see:
 ![image](https://www.antapp.tech/static/consensus.jpg)  
 
-8.RPC服务测试  
-如果私链搭建成功，那么区块高度会增加，可以通过RPC调用请求来得到当前区块链的高度信息，如图所示：
+8.Test RPC services
+Should the private chain deployment being successful, the block height will increase and you can rpc call to acquire current blockchain height, see:
 ![image](https://www.antapp.tech/static/OnchainDNA_rpc.jpg)
 
-示例
+Example
 ----
 
-RPC调用请求当前私有链高度：
+RPC call current block height:
 
 ```
 {"jsonrpc": "2.0", "method": "getblockcount", "params": [], "id": 5}
 ```
-
-发送请求后，将会得到如下的响应：
+response as:
 
 ```
 {"jsonrpc": "2.0", "id": 5, "result": 490490}
 ```
-说明私有链RPC服务正常。
+This tells the rpc of the priv chain is functional.
 
-###控制台使用方法
-1. 控制台指令  
-   `version` 显示当前软件的版本  
-   `help` 帮助菜单  
-   `clear` 清除屏幕  
-   `exit` 退出程序
-2. 钱包操作  
-   `create wallet <path>` 创建钱包文件  
-   `open wallet <path>` 打开钱包文件  
-   `rebuild index` 重建钱包索引
-   `list account` 列出钱包中的所有账户  
-   `list address` 列出钱包中的所有合约地址
-   `list asset` 列出钱包中的所有资产
-3. 查看节点信息  
-   `show state` 显示当前区块链同步状态
-   `show node` 显示当前已连接的节点地址和端口  
-   `show pool` 显示未处理交易
-4. 高级指令
-   `start consensus` 启动共识
+###Commands
+1. Commands  
+   `version` show current software version 
+   `help` help menu  
+   `clear` clear the screen  
+   `exit` exit the program
+2. Wallet Ops  
+   `create wallet <path>` Create wallet file  
+   `open wallet <path>` Open wallet file  
+   `rebuild index` rebuild wallet index
+   `list account` list all accounts in the wallet  
+   `list address` list all contract adds in the wallet
+   `list asset` list all assets in the wallet
+3. Check Node Info  
+   `show state` Show current sync status
+   `show node` show nodes and ports currently linked  
+   `show pool` show pending tx
+4. Advanced
+   `start consensus` Initiate the Consensus
