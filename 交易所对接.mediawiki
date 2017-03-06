@@ -50,7 +50,7 @@ AntsharesDaemon 有以下三个功能：
 
 :help  
 
-:[http://onchainwiki.azurewebsites.net/images/5/5c/2017-01-16_14-56-54.png 图片：所有 CLI 命令]
+:[http://onchainwiki.azurewebsites.net/images/9/93/2017-03-06_11-10-38.png 图片：所有 CLI 命令]
 
 3、它包含一个共识机制，可以开启 Consensus 与其它节点达成共识
 
