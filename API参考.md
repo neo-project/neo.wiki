@@ -26,18 +26,18 @@ RPC服务器启动后，会监听TCP端口，默认端口为10332（测试网络
 |方法|参数|需要解锁|说明|
 |---|---|---|---|
 |getbalance|\<asset_id\>|是|根据指定的资产编号，返回钱包中对应资产的余额信息|
-|getbestblockhash|||获取主链中高度最大的区块的散列|
-|getblock|\<hash\> [verbose=0]||根据指定的散列值，返回对应的区块信息|
-|getblock|\<index\> [verbose=0]||根据指定的索引，返回对应的区块信息|
-|getblockcount|||获取主链中区块的数量|
-|getblockhash|\<index\>||根据指定的索引，返回对应区块的散列值|
-|getconnectioncount|||获取节点当前的连接数|
-|getrawmempool|||获取内存中未确认的交易列表|
-|getrawtransaction|\<txid\> [verbose=0]||根据指定的散列值，返回对应的交易信息|
-|gettxout|\<txid\> \<n\>||根据指定的散列和索引，返回对应的零钱信息|
-|sendrawtransaction|\<hex\>||广播交易|
+|getbestblockhash| | |获取主链中高度最大的区块的散列|
+|getblock|\<hash\> [verbose=0]| |根据指定的散列值，返回对应的区块信息|
+|getblock|\<index\> [verbose=0]| |根据指定的索引，返回对应的区块信息|
+|getblockcount| | |获取主链中区块的数量|
+|getblockhash|\<index\>| |根据指定的索引，返回对应区块的散列值|
+|getconnectioncount| | |获取节点当前的连接数|
+|getrawmempool| | |获取内存中未确认的交易列表|
+|getrawtransaction|\<txid\> [verbose=0]| |根据指定的散列值，返回对应的交易信息|
+|gettxout|\<txid\> \<n\>| |根据指定的散列和索引，返回对应的零钱信息|
+|sendrawtransaction|\<hex\>| |广播交易|
 |sendtoaddress|\<asset_id\> \<address\> \<value\> [fee=0]|是|向指定地址转账|
-|submitblock|\<hex\>||提交新的区块|
+|submitblock|\<hex\>| |提交新的区块|
 
 GET请求示例
 ----
