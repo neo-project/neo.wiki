@@ -1,4 +1,4 @@
-每个小蚁节点都可选的提供了一套API接口，用于从节点获取区块链数据，使得开发区块链应用变得十分方便。接口通过[JSON-RPC](http://www.jsonrpc.org/specification)的方式提供，底层使用HTTP/HTTPS协议进行通讯。要启动一个提供RPC服务的节点，可运行以下命令：
+每个小蚁节点 [AntSharesCore-CLI](https://github.com/AntShares/AntSharesCore/releases) 都可选的提供了一套 API 接口，用于从节点获取区块链数据，使得开发区块链应用变得十分方便。接口通过 [JSON-RPC](http://www.jsonrpc.org/specification) 的方式提供，底层使用HTTP/HTTPS协议进行通讯。要启动一个提供RPC服务的节点，可运行以下命令：
 
 ```
 dotnet AntSharesDaemon.dll /rpc
@@ -45,7 +45,7 @@ GET请求示例
 一次典型的GET请求格式如下：
 
 ```
-http://somewebsite.com?jsonrpc=2.0&method=subtract&params=[40, 15]&id=1
+http://somewebsite.com:10332?jsonrpc=2.0&method=subtract&params=[40, 15]&id=1
 ```
 
 发送请求后，将会得到如下的响应：
