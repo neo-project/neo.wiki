@@ -31,7 +31,7 @@ AntSharesCore-CLI 下载地址：
 
 [https://github.com/AntShares/AntSharesCore/releases github.com/AntShares/AntSharesCore/releases]
 
-AntSharesCore-CLI有以下三个功能：
+AntSharesCore-CLI 有以下三个功能：
 
 1、每个小蚁节点都可选的提供了一套API接口，用于从节点获取区块链数据，使得开发区块链应用变得十分方便。接口通过 [http://www.jsonrpc.org/specification JSON-RPC] 的方式提供，底层使用HTTP/HTTPS协议进行通讯。
 
@@ -61,7 +61,7 @@ AntSharesCore-CLI有以下三个功能：
 
 钱包是用来存储账户（包含公钥和私钥）、合约地址等信息，是用户持有资产的最重要的凭证，一定要保管好钱包文件和钱包密码，不要丢失或泄露。
 
-交易所需要一个在线钱包管理用户充值地址，可以用 AntSharesCore-CLI 或 AntSharesUI 创建钱包，两个程序创建的钱包文件是通用的。
+交易所需要一个在线钱包管理用户充值地址，可以用 AntSharesCore-CLI 或 AntSharesCore-GUI 创建钱包，两个程序创建的钱包文件是通用的。
 
 *交易所不必为每个地址创建一个钱包，一般是一个在线钱包存储用户所有充值地址。也可以用一个冷钱包（离线钱包）作为更安全的存储方式。
 
@@ -69,7 +69,7 @@ AntSharesCore-CLI有以下三个功能：
 
 方法：输入命令 create wallet <nowiki><path></nowiki> 其中 <nowiki><path></nowiki> 为钱包路径及名称，扩展名任意。 如 create wallet mywallet.db3。然后设置钱包密码即可。
 
-程序：AntSharesUI [https://www.antshares.org/download 下载地址]
+程序：AntSharesCore-GUI [https://www.antshares.org/download 下载地址]
 
 方法：在菜单中，点击“钱包”，“创建钱包数据库”，然后选择钱包文件保存位置，然后设置钱包密码。
 
