@@ -101,8 +101,8 @@
 ### 3.2.1发起交易
 (1)交易需对方各自发起交易请求，确定将要发送给对方的资产详情。如下图所示：    
 ![q](http://onchainwiki.azurewebsites.net/images/d/d3/Q.png)     
-(2)点击确定，生成交易请求。我们可以根据交易请求得知对方的发送详情，如下图所示：     
-![r](http://onchainwiki.azurewebsites.net/index.php?title=%E6%96%87%E4%BB%B6:R.png)     
+(2)点击确定，生成交易请求。我们可以根据交易请求得知对方的发送详情，如下图所示：       
+![r](http://onchainwiki.azurewebsites.net/images/f/f7/R.png)    
 ### 3.2.2合并交易
 (1)关闭发起的交易请求窗口后，就会跳转到合并交易请求界面，如下图所示：     
 ![s](http://onchainwiki.azurewebsites.net/images/8/82/S.png)       
