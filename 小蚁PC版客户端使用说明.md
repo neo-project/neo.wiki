@@ -94,8 +94,8 @@
 ![o](http://onchainwiki.azurewebsites.net/images/0/09/O.png)     
 备注信息格式目前无要求，如下图所示：      
 ![p](http://onchainwiki.azurewebsites.net/images/3/36/P.png)        
-在浏览器上可以查到的备注如下图所示：     
-![oo](http://onchainwiki.azurewebsites.net/index.php?title=%E6%96%87%E4%BB%B6:Oo.png)      
+在浏览器上可以查到的备注如下图所示：       
+![oo](http://onchainwiki.azurewebsites.net/images/9/9d/Oo.png)    
 
 ## 3.2交易
 ### 3.2.1发起交易
