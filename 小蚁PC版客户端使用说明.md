@@ -111,10 +111,10 @@
 (3)若点击接受，则之后需要双方签名并广播。具体操作见3.3签名。
 
 ## 3.3签名
-(1)将对方发来的需要签名的交易信息粘贴在输入框内，点击“签名”，生成输出数据，同时“广播”按钮显示出来，如下图所示：
-![u](http://onchainwiki.azurewebsites.net/images/0/02/U.png)    
-(2)点击“广播”后，交易成功发送，等待确认后便可完成该笔交易。如下图所示：
-![v](http://onchainwiki.azurewebsites.net/images/8/83/V.png)   
+(1)将对方发来的需要签名的交易信息粘贴在输入框内，点击“签名”，生成输出数据，同时“广播”按钮显示出来，如下图所示：       
+![u](http://onchainwiki.azurewebsites.net/images/0/02/U.png)      
+(2)点击“广播”后，交易成功发送，等待确认后便可完成该笔交易。如下图所示：      
+![v](http://onchainwiki.azurewebsites.net/images/8/83/V.png)     
 
 # 4高级
 ## 4.1提取小蚁币
