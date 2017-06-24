@@ -53,7 +53,7 @@ Antshares keeps records of the transfers of digital assets with e-contracts. In 
 
 The term Blockchain originates from Bitcoin. In his bitcoin whitepaper, Satoshi Nakamoto proposed the term _chain of blocks_ while in his following release of the original bitcoin program, the folder keeping transaction records was named _blockchain_. Originally, blockchain merely refers to the historical transaction data of bitcoin. The majority of the subsequent crypto-currencies named their folder of transaction data as blockchain as well, so this term began to refer to the historical transaction data of crypto-currencies.
 
-Since 2015, mainstream financial players started to look into systems like bitcoin, ethereum and Ripple. These financial institutions took a separate view on the underlying technology and the upper-level business of systems like bitcoin. They have been calling the combination of these underlying technologies as the _blockchain technology_. The blockchain technology is the combination of cryptography, network topology, consensus algorithm and game theory, etc, with technical modules like Proof of Work, Proof of Stake, Smart Contract, Lighting Network and Side Chain atop. 
+Since 2015, mainstream financial players started to look into systems like bitcoin, Ethereum and Ripple. These financial institutions took a separate view on the underlying technology and the upper-level business of systems like bitcoin. They have been calling the combination of these underlying technologies as the _blockchain technology_. The blockchain technology is the combination of cryptography, network topology, consensus algorithm and game theory, etc, with technical modules like Proof of Work, Proof of Stake, Smart Contract, Lighting Network and Side Chain atop. 
 
 <a name="b">
 ### **The Technological Core of the Blockchain**
@@ -71,15 +71,15 @@ Transaction instructions and authentication information in a blockchain system a
 
 Due to the high-latency nature of a P2P network, the chronological order of transactions observed by different nodes may not be necessarily consistent with each other. Thus, a mechanism is required in the blockchain system to reach consensus on the chronological order of transactions. This particular algorithm of reaching consensus on the chronological order of transactions in a given time window is called the consensus mechanism, such as:
 
-oProof of Work: Bitcoin, Ethereum(present)
+oProof of Work: Bitcoin, Ethereum (present)
 
-oProof of Stake: Peercoin, NXT, Ethereum(future)
+oProof of Stake: Peercoin, NXT, Ethereum (future)
 
 oDelegated Proof by Stake: BitShare, Crypti, Lisk
 
 oUNL/Quorum Slice：Ripple, Stellar
 
-oPractical Byzantine Fault Tolerance：Antshares(delegated Byzantine Fault Tolerance, or dBFT), Hyperledger Fabric
+oPractical Byzantine Fault Tolerance: Antshares (delegated Byzantine Fault Tolerance, or dBFT), Hyperledger Fabric
 
 **•Reaching distributed consensus on the historical data with hashing algorithm**
 
@@ -87,7 +87,7 @@ Blockchain systems create a chain structure via citing the hash value of the pre
 
 **•Reaching distributed consensus on the computation with Smart Contracts**
 
-Originally proposed by Nick Szabo in 1993, the concept of Smart Contract had come to existence long before the blockchain. Scripts of bitcoin basically realized the concept of Smart Contract while Ethereum have had great progress from there, creating a more flexible, Turing-Complete Smart Contract platform. Addtionally, Hyperledger also achieved Smart Contract based on a vessel technology (what it calls a chainnode).
+Originally proposed by Nick Szabo in 1993, the concept of Smart Contract had come to existence long before the blockchain. Scripts in Bitcoin basically realized the concept of a Smart Contract while Ethereum has had great progress from there, creating a more flexible, Turing-Complete Smart Contract platform. Additionally, Hyperledger also achieved Smart Contracts, based on a vessel technology (what it calls a chainnode).
 
 We consider the Smart Contract in a blockchain system is a re-consensus reached on the computation outcome of data input from the basic consensus on the contents, validity, chronological order and historical data.
 
@@ -97,13 +97,13 @@ Apart from the aforementioned consensus, blockchain may integrate technical modu
 ## **Design Goals**
 </a>
 
-The mission of the Antshares is about _digital assets for everyone_. Bitcoin wants to create a financial system parallel to the existing ones whereas Antshares is about building a financial system bridging the real-world assets. Meanwhile, the user-base of the Antshares is the great majority of Internet users, not just for Libertarians, Geeks and developers. To reach this goal, Antshares takes a very different underlying design.
+The mission of the Antshares is about _digital assets for everyone_. Bitcoin wants to create a financial system parallel to the existing ones, whereas Antshares is about building a financial system bridging the real-world assets. Meanwhile, Antshares is designed for the great majority of Internet users, not just for Libertarians, geeks and developers. To reach this goal, Antshares takes a very different underlying design.
 
 ### **Linking the Real-World with Compliance**
 
 **•Replacing Tokens with E-Contracts**
 
-The common practice when it comes to digitalizing assets is tokenizations. That is to say, user may issue s customized token and claims its binding assets. Then, this kind of tokens may be transferred and traded among users just like the bitcoin.
+The common practice when it comes to digitalizing assets is tokenizations. That is to say, they may issue X customized token and claims it's binding assets. Then, these kind of tokens may be transferred and traded among users just like Bitcoin.
 
 However, tokenization is flawed in terms of the existing laws. The transfer of tokens is much like the transfer of money, that is, the tokens could be transferred from the sender to the receiver with or without the latter’s consent. This kind of transfer is fine with currency, which does not carry obligations, not with assets like stock equities and creditor’s claims that do carry complicated rights and obligations. Thus, the transfer on Antshares is conducted in the form the e-contracts. In most cases, the transfer of assets requires the digital signatures signed with the private keys from both the sender and the receiver. In certain cases, an extra signature from the issuer of the asset is required. Recording transfers of assets on the Antshares is merely an onchain solution of the transfer of offchain assets. There are no new legal relationships that parties could enter into, so unlike the tokenization, flaws in laws are eliminated.
 
@@ -132,7 +132,7 @@ Should the One Man mode be considered post-event voting (adding blocks) thus to 
 
 In the One Man mode, post-event voting (adding blocks) is about voting on the content of the block, not about the generator of the block, making it suitable for a public blockchain with no identity information. However, in the One Man mode, the finality of a trade is rather weak, making it inappropriate for financial trading. On the other hand, the Joint mode introduces weak trust on the bookkeeping nodes, i.e. to believe that no major (1/3 or more) number of the bookkeeping nodes may gang up and do evil. This requires identity authentication of the controlling parties of the bookkeeping node to some extent, for one thing, to judge on their reputation and technological capacity, for another thing, should the nodes do evil, cryptographic evidence will be available for investigations. This leads to the conclusion that Joint Bookkeeping is suited for public blockchain with identity information or for Consortium/Private blockchains.
 
-The One Man mode is generally recognized with sound usability, i.e. in a world where Internet is segregated into different areas (e.g. the connection from one country to another was completely cut off.), the network will remain resilient. However, this usability is only available to nodes that followed the longest chain. When the segregated Internet comes back in one piece, history observed by the nodes that followed the shorter chain will be rewritten by the longest chain. For nodes that followed the shorter chain, this is some delusional usability that comes with the price of consistency.
+The One Man mode is generally recognized with sound usability, i.e. in a world where the Internet is segregated into different areas (e.g. the connection from one country to another was completely cut off.), the network will remain resilient. However, this usability is only available to nodes that followed the longest chain. When the segregated Internet comes back in one piece, history observed by the nodes that followed the shorter chain will be rewritten by the longest chain. For nodes that followed the shorter chain, this is some delusional usability that comes with the price of consistency.
 
 We could conclude that the One Man mode chooses Anonymity, and is trust-free on any node. But that comes with the price of consistency and finality. While the Joint mode is advantageous over consistency and finality, it requires nodes to authenticate themselves to achieve a weak trust from other nodes.
 
@@ -156,15 +156,15 @@ With Antshares, our design goal is to have a clear division of the system’s wo
 
 **Low Latency, High Throughput and Pluggable**
 
-When competing with traditional technology solutions, scalability is the handicap of blockchain technology. In order to have a censorship-immutable and trust-free system, bitcoin chose the Proof of Work consensus mechanism, compromising in latency and throughput. Antshares’s consensus mechanism depends on weak trust, granting it with low latency and high throughput. This consensus mechanism ensures a list of bookkeeping nodes in a small range with certainty and proficiency. Thus it’s low in latency and high in throughput.
+When competing with traditional technology solutions, scalability is the handicap of blockchain technology. In order to have a censorship-immutable and trust-free system, bitcoin chose the Proof of Work consensus mechanism, compromising in latency and throughput. Antshares’ consensus mechanism depends on weak trust, granting it with low latency and high throughput. This consensus mechanism ensures a list of bookkeeping nodes in a small range with certainty and proficiency. Thus it’s low in latency and high in throughput.
 
-At the moment, the block generating rate is manually set at 15 seconds. With low enough latency in inter-nodes connection in the future, most blocks will be generated by every 1 second. With the bandwidth at 100Mbit/t and external cryptographic computing hardware, the Antshares Blockchain is capable of handling thousands, if no tens of thousands, of transactions per second.
+At the moment, the block generating rate is manually set at 15 seconds. With low enough latency in inter-nodes connection in the future, most blocks will be generated by every 1 second. With the bandwidth at 100Mbit/t and external cryptographic computing hardware, the Antshares Blockchain is capable of handling thousands, if not tens of thousands, of transactions per second.
 
 Meanwhile, Antshares adopts a pluggable modular design. Users may employ their own consensus mechanism, ECC/Hasing Algorithm, P2P network protocol, etc. Antshares is easy to be reconstructed into a consortium/private blockchain with Antshares being viewed as the consortium’s/company’s voting power. Proof-of-concept trails can be performed on the public chain of Antshares by businesses while a quick shift and reconstruction to consortium/private chain is within the reach. Also, businesses may run Antshares-deprived consortium/private chain and shift it to the Antshares public chain without the hassle of rebuilding peripheral systems.
 
 **Hierarchical Design and Superconducting Transaction**
 
-A hierarchical design is indispensable to support sound scalability while maintaining multiple types of assets and transactions. Yet it is missing in blockchains with decentralized exchanges like Ripple, BitShare and NXT. These blockchains perform order-book-keeping and order-matching by themselves, with bids, cancels and matching operations all recorded onchain. This design is flawed as follows:
+A hierarchical design is indispensable to support sound scalability while maintaining multiple types of assets and transactions. Yet it is missing in blockchains with decentralized exchanges like Ripple, BitShare and NXT. These blockchains perform order-book-keeping and order-matching by themselves, with bids, cancels and matching operations all recorded onchain. The design flaws are as follows:
 
 •Bids and cancels wait for block confirmation, resulting in high latency and poor user experience
 
@@ -172,9 +172,9 @@ A hierarchical design is indispensable to support sound scalability while mainta
 
 •Chronological order of transactions is critical. However, placing the order-book-keeping and order-matching records on the underlying layer of the blockchain empowers bookkeeping nodes with greater privilege. The empowered nodes could rank orders based on their preference, granting them front-running capability.
 
-Though onchain asset exchange is supported by Antshares, the Antshares Blockchain itself does not provide functions like order-book-keeping and order-matching. It performs merely the execution and clearing&settlement of the trades. Our hierarchical design places the order-book-keeping and order-matching functions on the second layer while achieving the full trading capacity through a mechanism called _superconducting transaction_.
+Although onchain asset exchange is supported by Antshares, the Antshares Blockchain itself does not provide functions like order-book-keeping and order-matching. It performs merely the execution, clearing & settlement of the trades. Our hierarchical design places the order-book-keeping and order-matching functions on the second layer while achieving the full trading capacity through a mechanism called _superconducting transaction_.
 
-Parties involved in a superconducting transaction do not need to escrow their assets through a middleman (traditional exchange). Users send private-key-signed orders to the exchange while the latter completes the order-matching, then broadcast it onchain, then the clearing&settlement. Assets, all along the way, are within the control of the users, eliminating the moral risks of traditional exchanges. With the superconducting mechanism, exchanges perform merely the order-matching.
+Parties involved in a superconducting transaction do not need to escrow their assets through a middleman (traditional exchange). Users send private-key-signed orders to the exchange while the latter completes the order-matching, then broadcast it onchain, then the clearing & settlement. Assets, all along the way, are within the control of the users, eliminating the moral risks of traditional exchanges. With the superconducting mechanism, exchanges perform merely the order-matching.
 
 With the superconducting transaction mechanism, users enjoy absolute control. They can actively launch double-spending attack to avoid the order in question being settled. Exchanges, on the other hand, may blacklist the user as punishment and deterrence.
 
@@ -192,7 +192,7 @@ Moreover, Antshares is efficient in crowdfunding amount management. During recen
 
 Antshares is ideal for companies that are in need of an employee stock ownership program or cap table management. Certain firms in the U.S. have already adopted centralized service provider like eShares for their digitalized cap table management. However, the flaws of a centralized system are needless to say. For example, eShares is the single point of failure in question: once its server goes down or get hacked, all the equity data of its client companies are endangered.
 
-Blockchain-based Antshares is far more economical and secured than a centralized system. No single point of failure, no FUD for client companies. Also, the Smart Contract functionality of Antshares provides companies with flexible control over equity transfers. Companies may set a limit that stock equities can only be held by designated employees or investors, or set a limit on the proportion of the equities transferrable or tradable. For example, an employee may be limited that only 10% of his/her shares can be traded per year.
+Blockchain-based Antshares is far more economical and secure than a centralized system. No single point of failure, no FUD for client companies. Also, the Smart Contract functionality of Antshares provides companies with flexible control over equity transfers. Companies may set a limit that stock equities can only be held by designated employees or investors, or set a limit on the proportion of the equities transferrable or tradable. For example, an employee may be limited that only 10% of his/her shares can be traded per year.
 
 For the time being, ESOP solution consultancy firms provide paper-based plans. With Antshares, they can provide a powerful digitalized management solution to their client companies.
 
@@ -221,7 +221,7 @@ Supply Chain Finance may include multiple business modes and segments, ranging f
 
 ### **Others**
 
-With its asset issuance functionality, Antshares can be utilized for issuance of fund shares and asset vouchers. Meanwhile, Antshares’s digital contract functionality can be applied for evidence storage and financial contracting. Also, its decentralized transaction functionality has potentials in commodity exchanges and foreign exchange tradings.
+With its asset issuance functionality, Antshares can be utilized for issuance of fund shares and asset vouchers. Meanwhile, Antshares’s digital contract functionality can be applied for evidence storage and financial contracting. Also, its decentralized transaction functionality has potentials in commodity exchanges and foreign exchange trading.
 
 <a name="h">
 ## **Legal Status**
@@ -265,7 +265,7 @@ Extra service charge will be written into the corresponding addresses of the Ant
 
 100 Million Antshares exist, representing All of the ownership of the Antshares Blockchain. These 100 Million ANS will be created at once in the Genesis Block and distributed based on certain plans. The total number of Antshares is set at 100 Million, no alteration. The minimum unit of the ANS is 1 Antshares, no further division.
 
-ANS are used for
+ANS are used for:
 
 •Bookkeeper Election
 
@@ -279,7 +279,7 @@ ANS are used for
 
 100 Million AntCoins could be generated, representing ALL of the right of using the Antshares Blockchain. ANC will be generated by every new block. With the set slowly-decreasing pace of generation, ANC will be generated from 0 to 100 Million within approximately 22 years.
 
-ANC are used for
+ANC are used for:
 
 •Accounting Charge payment
 
