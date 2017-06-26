@@ -36,7 +36,7 @@
 |**Ubuntu 16.04**| |:white_check_mark:|:white_check_mark:|
 |**CentOS 7.1**| |:white_check_mark:|:white_check_mark:|
 |**Red Hat 7.1**| |:white_check_mark:|:white_check_mark:|
-|**Amazon Linux 2017.03.1 **| |:white_check_mark:|:white_check_mark:|
+|**Amazon Linux 2017.03.1**| |:white_check_mark:|:white_check_mark:|
 
 2. Linux Deployment Explained 
  
