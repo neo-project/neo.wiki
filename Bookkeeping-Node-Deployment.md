@@ -36,6 +36,7 @@
 |**Ubuntu 16.04**| |:white_check_mark:|:white_check_mark:|
 |**CentOS 7.1**| |:white_check_mark:|:white_check_mark:|
 |**Red Hat 7.1**| |:white_check_mark:|:white_check_mark:|
+|**Amazon Linux 2017.03.1 **| |:white_check_mark:|:white_check_mark:|
 
 2. Linux Deployment Explained 
  
@@ -63,6 +64,12 @@
     + `yum install scl-utils`  
     + `yum install rh-dotnetcore10`  
     + `scl enable rh-dotnetcore10 bash`  
+  - Amazon Linux 2017.03.01 (almost same as centos except for dotnet link)
+    + `sudo yum install libunwind libicu`  
+    + `curl -sSL -o dotnet.tar.gz https://go.microsoft.com/fwlink/?LinkID=843449`  
+    + `sudo mkdir -p /opt/dotnet && sudo tar zxf dotnet.tar.gz -C /opt/dotnet`  
+    + `sudo ln -s /opt/dotnet/dotnet /usr/local/bin`  
+
   - If the installation is successful, check if the dotnet core environment is successfully installed with the following command:
     + `mkdir hwapp`  
     + `cd hwapp`  
