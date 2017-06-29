@@ -204,12 +204,12 @@ Airlines, telecom operators, banks and hotels have already been issuing their ow
 
 However, the databases of these issuing bodies are information silos. Company A cannot acquire information on Company B’s issuance, making the credit points of A and B impossible to interoperate. But credit points issued on the Antshares Blockchain can be openly, transparently and confidently checked by anyone. This shall contain the issuer’s spamming incentives. Users’ transaction demands and market makers’ profit-seeking will forge a new market of multiple kinds of credit points, activating a large sum of sleeping points.
 
-<a name="a3d"></a>
+<a name="a3e"></a>
 ### Supply Chain Finance
 
 Supply Chain Finance may include multiple business modes and segments, ranging from factoring, trade finance, warehouse receipt finance, accounts receivable finance to corporate notes and credit financing in the supply chain. A blockchain-based distributed irrevocable business information platform provides authentic, effective and low-cost solutions to segments like participant verification, transaction validation, timeliness validation, bank due diligence and corporate financing documentation, thus enhancing the general efficiency of the supply chain finance.
 
-<a name="a3e"></a>
+<a name="a3f"></a>
 ### Others
 
 With its asset issuance functionality, Antshares can be utilized for issuance of fund shares and asset vouchers. Meanwhile, Antshares’s digital contract functionality can be applied for evidence storage and financial contracting. Also, its decentralized transaction functionality has potentials in commodity exchanges and foreign exchange trading.
