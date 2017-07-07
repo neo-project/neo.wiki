@@ -76,7 +76,6 @@
     + `dotnet new`  
     + `dotnet restore`  
     + `dotnet run`  
-    ![image](https://www.antapp.tech/static/hwapp1.gif)  
 
 4. Bookkeeping Node Deployment
   + Compile [Miner], or download it from our official website.
