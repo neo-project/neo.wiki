@@ -70,7 +70,7 @@
     + `sudo mkdir -p /opt/dotnet && sudo tar zxf dotnet.tar.gz -C /opt/dotnet`  
     + `sudo ln -s /opt/dotnet/dotnet /usr/local/bin`  
 
-  - If the installation is successful, check if the dotnet core environment is successfully installed with the following command:
+  If the installation is successful, check if the dotnet core environment is successfully installed with the following command:
     + `mkdir hwapp`  
     + `cd hwapp`  
     + `dotnet new`  
