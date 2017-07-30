@@ -48,12 +48,13 @@
     + `sudo sh -c 'echo "deb [arch=amd64] https://apt-mo.trafficmanager.net/repos/dotnet-release/ trusty main" > /etc/apt/sources.list.d/dotnetdev.list'`  
     + `sudo apt-key adv --keyserver apt-mo.trafficmanager.net --recv-keys 417A0893`  
     + `sudo apt-get update`  
-    + `sudo apt-get install dotnet-dev-1.0.0-preview2-003131`  
-  - Ubuntu 16.04  
+    + `sudo apt-get install dotnet-dev-1.0.4`  
+  - Ubuntu 16.04
     + `sudo sh -c 'echo "deb [arch=amd64] https://apt-mo.trafficmanager.net/repos/dotnet-release/ trusty main" > /etc/apt/sources.list.d/dotnetdev.list'`  
     + `sudo apt-key adv --keyserver apt-mo.trafficmanager.net --recv-keys 417A0893`  
     + `sudo apt-get update`  
-    + `sudo apt-get install dotnet-dev-1.0.0-preview2-003131`
+    + `sudo apt-get install dotnet-dev-1.0.4`
+    +  Note: on some distributions, above command will fail because libicu52_52 is not part of the official repositories yet. You can download it manually here: https://packages.ubuntu.com/en/trusty/libicu52
   - CentOS 7.1  
     + `sudo yum install libunwind libicu`  
     + `curl -sSL -o dotnet.tar.gz https://go.microsoft.com/fwlink/?LinkID=827529`  
@@ -126,5 +127,3 @@ If the installation is successful, check if the dotnet core environment is succe
  `dotnet AntSharesDaemon.dll /rpc`
 
 (if you see KeyNotFoundException, probably Miner node had run once before config change. You can delete directory /Chain under /Miner and run again to solve this.)
-
-
