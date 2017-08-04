@@ -19,30 +19,29 @@
 1. 假设交易所所有地址都在一个钱包里；
 
 2. 计算过程：
-  TotalNeoGas = 分发的Gas总量，由交易所确定
-  NeoAmountA1 = A用户第1次快照时刻持仓量
-  NeoAmountA = NeoAmountA1 + … + NeoAmountAn
-  NeoAmountTotal = NeoAmountA + … + NeoAmountZ
-  NeoRatioA = NeoAmountA / NeoAmountTotal
-  所以A用户应得Gas数量为：
-  DistributedGasA = TotalNeoGas * NeoRatioA
+  TotalNeoGas = 分发的Gas总量，由交易所确定  
+  NeoAmountA1 = A用户第1次快照时刻持仓量  
+  NeoAmountA = NeoAmountA1 + … + NeoAmountAn  
+  NeoAmountTotal = NeoAmountA + … + NeoAmountZ  
+  NeoRatioA = NeoAmountA / NeoAmountTotal  
+  所以A用户应得Gas数量为：  
+  DistributedGasA = TotalNeoGas * NeoRatioA  
 
 3. 快照间隔越短，计算越精确；
 
-4. 如果快照时间间隔不均匀，可以采用加权平均算法：
-  TotalNeoGas = 分发的Gas总量，由交易所确定
-  Tn= 第n次快照时刻与第n-1次快照时刻间隔
-  NeoAmountA1 = A用户第1次快照时刻持仓量
-  NeoAmountA = NeoAmountA1 * T1 + … + NeoAmountAn * Tn
-  NeoAmountTotal = (NeoAmountA + … + NeoAmountZ) * (T1 + ... + Tn)
-  NeoRatioA = NeoAmountA / NeoAmountTotal
-  所以A用户应得Gas数量为：
-  DistributedGasA = TotalNeoGas * NeoRatioA
+4. 如果快照时间间隔不均匀，可以采用加权平均算法：  
+  TotalNeoGas = 分发的Gas总量，由交易所确定  
+  Tn= 第n次快照时刻与第n-1次快照时刻间隔  
+  NeoAmountA1 = A用户第1次快照时刻持仓量  
+  NeoAmountA = NeoAmountA1 * T1 + … + NeoAmountAn * Tn  
+  NeoAmountTotal = (NeoAmountA + … + NeoAmountZ) * (T1 + ... + Tn)  
+  NeoRatioA = NeoAmountA / NeoAmountTotal  
+  所以A用户应得Gas数量为：  
+  DistributedGasA = TotalNeoGas * NeoRatioA  
 
-### Neo提取Gas的操作过程说明
+### Neo提取Gas的操作过程说明  
 1. 运行客户端
 >./neo-cli.dll /rpc  
-![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas2.png)
 2. 查看客户端版本
 >version  
 ![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas3.png)
@@ -74,13 +73,13 @@ Height: 区块高度/区块头高度, Nodes: 连接节点数量
 
 ### Neo Gas的介绍
 
-1. 简介
+1. 简介  
   Neo Gas共1亿份，代表了Neo区块链的使用权。Neo Gas会随着每个新区块的生成而产生，依照既定的缓慢衰减的发行速度，经历总量从0到1亿的过程，约22年达到1亿总量。只要获得Neo，Neo Gas便会在系统中按照算法自动生成。
 
-2. 基本概念
+2. 基本概念  
   每一个Neo都有两种状态：unspent和spent。每一个Gas也有两种状态，available和unavailable。一个Neo的生命周期以转入地址起始，转出地址截止，转入时状态变为unspent，转出时状态变为spent。当Neo处于unspent状态时，所产生的Gas为unavailable状态，即不可提取。当Neo处于spent状态时，期间所产生的Gas变为available，用户可以提取。
 
-3. 数学模型
+3. 数学模型  
   t_start = Neo变为unspent状态时刻
   t_end = Neo变为spent状态时刻
   Δt_const = t_end - t_start
