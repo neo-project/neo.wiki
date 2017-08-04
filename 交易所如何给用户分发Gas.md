@@ -42,6 +42,7 @@
 ### Neo提取Gas的操作过程说明  
 1. 运行客户端
 >./neo-cli.dll /rpc  
+![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas2.png)
 2. 查看客户端版本
 >version  
 ![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas3.png)
