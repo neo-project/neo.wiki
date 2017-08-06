@@ -90,7 +90,7 @@ Height: 区块高度/区块头高度, Nodes: 连接节点数量
   Available Gas = f(neo_amount, Δt_const)  
   Unavailable Gas = f(neo_amount,  Δt_var)  
   Please note that:  
-  Δt_const is fixed, thus the drawable Gas is of a fixed amount too. And this amount is a function of the amount of Neo held by the user and the duration between the moments that he or she transferred this amount of Neo into and out of his or her address. The current time is a variable, so the amount of the undrawable Gas also grows through time, which means it is a variable.
+  Δt_const is fixed, thus the available Gas is of a fixed amount too. And this amount is a function of the amount of Neo held by the user and the duration between the moments that he or she transferred this amount of Neo into and out of his or her address. The current time is a variable, so the amount of the unavailable Gas also grows through time, which means it is a variable.
 
 4. Usage  
   - To pay to the Neo blockchain for recording 
