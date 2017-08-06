@@ -37,42 +37,42 @@
 >./neo-cli.dll /rpc  
 ![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas2.png)
 2. Check the version of the client
->version
+>version  
 ![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas3.png)
 3. Check the synchronized height of the client
->show state
-![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas4.png)
+>show state  
+![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas4.png)  
 Height: 区块高度/区块头高度, Nodes: 连接节点数量
 
 4. Create a wallet
->create wallet /home/NeoNode/test.db3
+>create wallet /home/NeoNode/test.db3  
 ![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas5.png)
 
 5. Open the wallet created in the last step
->open wallet /home/NeoNode/test.db3
+>open wallet /home/NeoNode/test.db3  
 ![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas6.png)
 
 6. Check the address list in the wallet
->list address
+>list address  
 ![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas7.png)
 
 7. Check the assets in the wallet
->list asset
+>list asset  
 ![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas8.png)
 
 8. Get the details of the balances of Neo Gas in the wallet
->show gas
+>show gas  
 ![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas9.png)
 
 9. Transfer to your own wallet, and by transferring to yourself change the status of Gas to be drawable.
->send NEO AaAHt6Xi51iMCaDaYoDFTFLnGbBN1m75SM 1
+>send NEO AaAHt6Xi51iMCaDaYoDFTFLnGbBN1m75SM 1  
 ![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas3.png)
 
 10. Get the details of the balances of Neo Gas in the wallet again. Now the status of all the Gas should be drawable. 
->show gas
+>show gas  
 
 11. Draw Neo Gas
->claim gas
+>claim gas  
 
 ### Introduction of Neo Gas
 
