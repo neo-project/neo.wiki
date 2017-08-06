@@ -16,21 +16,21 @@
 
 2. Calculation Procedure:
   Let TotalNeoGas be the total amount of Gas to be distributed (decided by the exchange), and NeoAmountA1 be the position of User A at the 1st Snapshot moment, then
-  NeoAmountA = NeoAmountA1 + … + NeoAmountAn
-  NeoAmountTotal = NeoAmountA + … + NeoAmountZ
-  NeoRatioA = NeoAmountA / NeoAmountTotal. 
-  Thus, the amount of Gas that User A should be granted can be calculated as: 
-  DistributedGasA = TotalNeoGas x NeoRatioA
+  NeoAmountA = NeoAmountA1 + … + NeoAmountAn  
+  NeoAmountTotal = NeoAmountA + … + NeoAmountZ  
+  NeoRatioA = NeoAmountA / NeoAmountTotal  
+  Thus, the amount of Gas that User A should be granted can be calculated as:  
+  DistributedGasA = TotalNeoGas x NeoRatioA  
 
 3. The shorter the snapshot interval, the more precise the calculation is;
 
 4. If the snapshot interval is not uniform, we will use the weighted average calculation as the following:
-  Let TotalNeoGas be the total amount of Gas to be distributed (decided by the exchange), NeoAmountA1 be the position of User A at the 1st Snapshot, and Tn be the time length between the nth snapshot and the n-1th snapshot, then
-  NeoAmountA = NeoAmountA1 x T1 + … + NeoAmountAn x Tn
-  NeoAmountTotal = (NeoAmountA + … + NeoAmountZ) x (T1 + ... + Tn)
-  NeoRatioA = NeoAmountA / NeoAmountTotal
-  Thus, the amount of Gas that User A should be granted can be calculated as:
-  DistributedGasA = TotalNeoGas x NeoRatioA. 
+  Let TotalNeoGas be the total amount of Gas to be distributed (decided by the exchange), NeoAmountA1 be the position of User A at the 1st Snapshot, and Tn be the time length between the nth snapshot and the n-1th snapshot, then  
+  NeoAmountA = NeoAmountA1 x T1 + … + NeoAmountAn x Tn  
+  NeoAmountTotal = (NeoAmountA + … + NeoAmountZ) x (T1 + ... + Tn)  
+  NeoRatioA = NeoAmountA / NeoAmountTotal  
+  Thus, the amount of Gas that User A should be granted can be calculated as:  
+  DistributedGasA = TotalNeoGas x NeoRatioA.  
 
 ### The Operational Procedure Taken by Neo to Draw Gas 
 1. Run the client
