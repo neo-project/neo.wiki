@@ -66,7 +66,9 @@ Height: height/header height, Nodes: amount of connected nodes
 8. Get the details of the balances of Neo Gas in the wallet
 >show gas  
 ![img](https://github.com/PeterLinX/images/blob/master/gas8.png)
-  
+
+   
+
 9. Transfer to your own wallet, and by transferring to yourself change the status of Gas to be drawable.
 >send NEO AaAHt6Xi51iMCaDaYoDFTFLnGbBN1m75SM 1  
 ![img](https://github.com/PeterLinX/images/blob/master/gas9.png)
