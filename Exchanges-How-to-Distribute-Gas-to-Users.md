@@ -44,7 +44,7 @@
 
 3. Check the synchronized height of the client
 >show state  
-![img](https://github.com/PeterLinX/images/blob/master/gas3.png)
+![img](https://github.com/PeterLinX/images/blob/master/gas3.png)  
 Height: height/header height, Nodes: amount of connected nodes
 
 4. Create a wallet
