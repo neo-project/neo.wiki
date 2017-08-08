@@ -32,47 +32,56 @@
   Thus, the amount of Gas that User A should be granted can be calculated as:  
   DistributedGasA = TotalNeoGas x NeoRatioA.  
 
+   ​
+
 ### The Operational Procedure Taken by Neo to Draw Gas 
 1. Run the client
 >./neo-cli.dll /rpc  
-![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas2.png)
+
 2. Check the version of the client
 >version  
-![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas3.png)
+![img](https://github.com/PeterLinX/images/blob/master/gas2.png)
+
 3. Check the synchronized height of the client
 >show state  
-![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas4.png)  
-Height: 区块高度/区块头高度, Nodes: 连接节点数量
+![img](https://github.com/PeterLinX/images/blob/master/gas3.png)
+Height: height/header height, Nodes: amount of connected nodes
 
 4. Create a wallet
 >create wallet /home/NeoNode/test.db3  
-![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas5.png)
+![img](https://github.com/PeterLinX/images/blob/master/gas4.png)
 
 5. Open the wallet created in the last step
 >open wallet /home/NeoNode/test.db3  
-![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas6.png)
+![img](https://github.com/PeterLinX/images/blob/master/gas5.png)
 
 6. Check the address list in the wallet
 >list address  
-![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas7.png)
+![img](https://github.com/PeterLinX/images/blob/master/gas6.png)
 
 7. Check the assets in the wallet
 >list asset  
-![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas8.png)
+![img](https://github.com/PeterLinX/images/blob/master/gas7.png)
 
 8. Get the details of the balances of Neo Gas in the wallet
 >show gas  
-![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas9.png)
+![img](https://github.com/PeterLinX/images/blob/master/gas8.png)
 
 9. Transfer to your own wallet, and by transferring to yourself change the status of Gas to be drawable.
 >send NEO AaAHt6Xi51iMCaDaYoDFTFLnGbBN1m75SM 1  
-![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas3.png)
+![img](https://github.com/PeterLinX/images/blob/master/gas9.png)
 
 10. Get the details of the balances of Neo Gas in the wallet again. Now the status of all the Gas should be drawable. 
 >show gas  
+![img](https://github.com/PeterLinX/images/blob/master/gas10.png)
 
 11. Draw Neo Gas
 >claim gas  
+![img](https://github.com/PeterLinX/images/blob/master/gas11.png)
+
+12. Check balace again
+>list asset  
+![img](https://github.com/PeterLinX/images/blob/master/gas12.png)
 
 ### Introduction of Neo Gas
 
