@@ -41,13 +41,12 @@
 1. 运行客户端
 >./neo-cli.dll /rpc  
 ![img](https://github.com/PeterLinX/images/blob/master/gas2.png)
-
 2. 查看客户端版本
 >version  
 ![img](https://github.com/PeterLinX/images/blob/master/gas3.png)
 3. 查看客户端同步高度
 >show state  
-![img](https://github.com/PeterLinX/images/blob/master/gas4.png)
+![img](https://github.com/PeterLinX/images/blob/master/gas4.png)  
 Height: 区块高度/区块头高度, Nodes: 连接节点数量
 4. 创建钱包
 >create wallet /home/NeoNode/test.db3  
