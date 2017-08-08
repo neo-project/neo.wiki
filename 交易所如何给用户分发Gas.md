@@ -37,6 +37,8 @@
   所以A用户应得Gas数量为：  
   DistributedGasA = TotalNeoGas * NeoRatioA  
 
+   ​
+
 ### Neo提取Gas的操作过程说明  
 1. 运行客户端
 >./neo-cli.dll /rpc  
@@ -74,6 +76,8 @@ Height: 区块高度/区块头高度, Nodes: 连接节点数量
 12. 再次查看钱包余额，确认提取成功
 >list asset  
 ![img](https://github.com/PeterLinX/images/blob/master/gas12.png)  
+
+   ​
 
 ### Neo Gas的介绍
 
