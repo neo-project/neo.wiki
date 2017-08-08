@@ -40,29 +40,30 @@
 ### Neo提取Gas的操作过程说明  
 1. 运行客户端
 >./neo-cli.dll /rpc  
-![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas2.png)
+![img](https://github.com/PeterLinX/images/blob/master/gas2.png)
+
 2. 查看客户端版本
 >version  
-![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas3.png)
+![img](https://github.com/PeterLinX/images/blob/master/gas3.png)
 3. 查看客户端同步高度
 >show state  
-![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas4.png)
+![img](https://github.com/PeterLinX/images/blob/master/gas4.png)
 Height: 区块高度/区块头高度, Nodes: 连接节点数量
 4. 创建钱包
 >create wallet /home/NeoNode/test.db3  
-![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas5.png)
+![img](https://github.com/PeterLinX/images/blob/master/gas5.png)
 5. 打开钱包
 >open wallet /home/NeoNode/test.db3  
-![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas6.png)
+![img](https://github.com/PeterLinX/images/blob/master/gas6.png)
 6. 查看钱包里的地址列表
 >list address  
-![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas7.png)
+![img](https://github.com/PeterLinX/images/blob/master/gas7.png)
 7. 查看钱包资产
 >list asset  
-![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas8.png)
+![img](https://github.com/PeterLinX/images/blob/master/gas8.png)
 8. 获取钱包Neo Gas余额详情
 >show gas  
-![img](https://raw.githubusercontent.com/wiki/neo-project/images/gas9.png)
+![img](https://github.com/PeterLinX/images/blob/master/gas9.png)
 9. 给自己的钱包地址转账，通过给自己转账将gas状态变为可提取状态
 >send NEO AaAHt6Xi51iMCaDaYoDFTFLnGbBN1m75SM 1
 10. 再次获取钱包Neo Gas余额详情，此时所有gas都为可提取状态
