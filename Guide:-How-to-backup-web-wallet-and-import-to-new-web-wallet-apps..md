@@ -53,7 +53,7 @@ The previous [app.antshares.org](app.antshares.org) web wallet will stop being m
 
    ![7](https://raw.githubusercontent.com/merlin217/NEO/master/Asset_EN/7.png)
 
-   You can choose to import [Web file](#2.1 Import Web File) or [Private Key](#2.2 Import Private Key) you previously backed up. 
+   You can choose to import [Web file](https://github.com/neo-project/neo/wiki/Guide:-How-to-backup-web-wallet-and-import-to-new-web-wallet-apps.#21-import-web-file) or [Private Key](https://github.com/neo-project/neo/wiki/Guide:-How-to-backup-web-wallet-and-import-to-new-web-wallet-apps.#22-Import-Private-Key) you previously backed up. 
 
    ​
 
