@@ -8,7 +8,7 @@ The previous [app.antshares.org](app.antshares.org) web wallet will stop being m
 
 1. ### Backup your wallet from [app.antshares.org](app.antshares.org). 
 
-   There are two ways to backing up your wallet: by saving the Wallet file (go to [1.1](https://github.com/neo-project/neo/wiki/_new#11-saving-the-wallet-file)) or by saving the private key (go to [1.2](https://github.com/neo-project/neo/wiki/_new#12-saving-your-private-key))
+   There are two ways to backing up your wallet: by saving the Wallet file (go to [1.1](https://github.com/neo-project/neo/wiki/Guide%3A-How-to-backup-web-wallet-and-import-to-new-web-wallet-apps./_edit#11-saving-the-wallet-file)) or by saving the private key (go to [1.2](https://github.com/neo-project/neo/wiki/Guide%3A-How-to-backup-web-wallet-and-import-to-new-web-wallet-apps./_edit#12-saving-your-private-key))
 
 
    ### 1.1 Saving the Wallet file
@@ -25,7 +25,7 @@ The previous [app.antshares.org](app.antshares.org) web wallet will stop being m
 
    ![3](https://raw.githubusercontent.com/merlin217/NEO/master/Asset_EN/3.png)
 
-   *Now you have backed up your wallet file. Keep it safe. It is the only way to retrieve your wallet if you do not have a backup of your private key. (See [1.2](https://github.com/neo-project/neo/wiki/_new#12-saving-your-private-key) to backup private key. See [2.](https://github.com/neo-project/neo/wiki/_new#import-your-wallet-to-the-new-web-app) to Import your wallet to a new web app)*
+   *Now you have backed up your wallet file. Keep it safe. It is the only way to retrieve your wallet if you do not have a backup of your private key. (See [1.2](https://github.com/neo-project/neo/wiki/Guide%3A-How-to-backup-web-wallet-and-import-to-new-web-wallet-apps./_edit#12-saving-your-private-key) to backup private key. See [2.](https://github.com/neo-project/neo/wiki/Guide%3A-How-to-backup-web-wallet-and-import-to-new-web-wallet-apps./_edit#import-your-wallet-to-the-new-web-app) to Import your wallet to a new web app)*
 
    ### 1.2 Saving your Private Key
 
@@ -41,7 +41,7 @@ The previous [app.antshares.org](app.antshares.org) web wallet will stop being m
 
     ![6](https://raw.githubusercontent.com/merlin217/NEO/master/Asset_EN/6.png)
 
-    *Now you have your Private Key ready to import. (go to [2.](https://github.com/neo-project/neo/wiki/Guide:-How-to-backup-web-wallet-and-import-to-new-web-wallet-apps.#import-your-wallet-to-the-new-web-app) )*
+    *Now you have your Private Key ready to import. (go to [2.](https://github.com/neo-project/neo/wiki/Guide%3A-How-to-backup-web-wallet-and-import-to-new-web-wallet-apps./_edit#import-your-wallet-to-the-new-web-app) )*
 
   ​
 
@@ -53,7 +53,7 @@ The previous [app.antshares.org](app.antshares.org) web wallet will stop being m
 
    ![7](https://raw.githubusercontent.com/merlin217/NEO/master/Asset_EN/7.png)
 
-   You can choose to import [Web file](https://github.com/neo-project/neo/wiki/Guide:-How-to-backup-web-wallet-and-import-to-new-web-wallet-apps.#21-import-web-file) or [Private Key](https://github.com/neo-project/neo/wiki/Guide:-How-to-backup-web-wallet-and-import-to-new-web-wallet-apps.#22-Import-Private-Key) you previously backed up. 
+   You can choose to import [Web file](https://github.com/neo-project/neo/wiki/Guide%3A-How-to-backup-web-wallet-and-import-to-new-web-wallet-apps./_edit#21-import-web-file) or [Private Key](https://github.com/neo-project/neo/wiki/Guide%3A-How-to-backup-web-wallet-and-import-to-new-web-wallet-apps./_edit#22-import-private-key) you previously backed up. 
 
    ​
 
