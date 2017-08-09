@@ -8,7 +8,7 @@ The previous [app.antshares.org](app.antshares.org) web wallet will stop being m
 
 1. ### Backup your wallet from [app.antshares.org](app.antshares.org). 
 
-   There are two ways to backing up your wallet: by saving the Wallet file (go to [1.1](#1.1-Saving-the-Wallet-file)) or by saving the private key (go to [1.2](#1.2-Saving-your-Private-Key))
+   There are two ways to backing up your wallet: by saving the Wallet file (go to [1.1](#1.1-saving-the-wallet-file)) or by saving the private key (go to [1.2](#1.2-saving-your-private-key))
 
 
    ### 1.1 Saving the Wallet file
