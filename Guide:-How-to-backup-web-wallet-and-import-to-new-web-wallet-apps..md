@@ -8,7 +8,7 @@ The previous [app.antshares.org](app.antshares.org) web wallet will stop being m
 
 1. ### Backup your wallet from [app.antshares.org](app.antshares.org). 
 
-   There are two ways to backing up your wallet: by saving the Wallet file (go to [1.1](https://github.com/neo-project/neo/wiki/Guide%3A-How-to-backup-web-wallet-and-import-to-new-web-wallet-apps./_edit#11-saving-the-wallet-file)) or by saving the private key (go to [1.2](https://github.com/neo-project/neo/wiki/Guide%3A-How-to-backup-web-wallet-and-import-to-new-web-wallet-apps./_edit#12-saving-your-private-key))
+   There are two ways to backing up your wallet: by saving the Wallet file (go to [1.1](https://github.com/neo-project/neo/wiki/Guide:-How-to-backup-web-wallet-and-import-to-new-web-wallet-apps.#11-saving-the-wallet-file)) or by saving the private key (go to [1.2](https://github.com/neo-project/neo/wiki/Guide:-How-to-backup-web-wallet-and-import-to-new-web-wallet-apps.#12-saving-your-Private-Key))
 
 
    ### 1.1 Saving the Wallet file
