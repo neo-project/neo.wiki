@@ -25,7 +25,7 @@ The previous [app.antshares.org](app.antshares.org) web wallet will stop being m
 
    ![3](https://raw.githubusercontent.com/merlin217/NEO/master/Asset_EN/3.png)
 
-   *Now you have backed up your wallet file. Keep it safe. It is the only way to retrieve your wallet if you do not have a backup of your private key. (See [1.2](#1.2-Saving-your-Private-Key) to backup private key. See [2.](#Import-your-Wallet-to-the-new-web-app) to Import your wallet to a new web app)*
+   *Now you have backed up your wallet file. Keep it safe. It is the only way to retrieve your wallet if you do not have a backup of your private key. (See [1.2](#12-saving-your-private-key) to backup private key. See [2.](#import-your-wallet-to-the-new-web-app) to Import your wallet to a new web app)*
 
    ### 1.2 Saving your Private Key
 
@@ -41,7 +41,7 @@ The previous [app.antshares.org](app.antshares.org) web wallet will stop being m
 
     ![6](https://raw.githubusercontent.com/merlin217/NEO/master/Asset_EN/6.png)
 
-    *Now you have your Private Key ready to import. (go to [2.](#Import-your-Wallet-to-the-new-web-app) )*
+    *Now you have your Private Key ready to import. (go to [2.](#import-your-wallet-to-the-new-web-app) )*
 
   ​
 
@@ -53,7 +53,7 @@ The previous [app.antshares.org](app.antshares.org) web wallet will stop being m
 
    ![7](https://raw.githubusercontent.com/merlin217/NEO/master/Asset_EN/7.png)
 
-   You can choose to import [Web file](#2.1-Import-Web-File) or [Private Key](#2.2-Import-Private-Key) you previously backed up. 
+   You can choose to import [Web file](#21-import-web-file) or [Private Key](#22-import-private-key) you previously backed up. 
 
    ​
 
