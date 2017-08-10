@@ -1,5 +1,3 @@
-# Guide: How to backup web wallet and import to new web wallet apps.  
-
 The previous [app.antshares.org](app.antshares.org) web wallet will stop being maintained. It will only retain *Backup Wallet* and *receive* functions. A new web wallet is available at: https://neowallet.cn/
 
 *This guide is intended for users of the [app.antshares.org](app.antshares.org) wallet that have previously created a wallet on this web app. The guide will help users backup their wallet and import it to the [new web app](https://neowallet.cn/).*
