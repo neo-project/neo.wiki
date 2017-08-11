@@ -81,3 +81,11 @@ The previous [app.antshares.org](app.antshares.org) web wallet will discontinue 
 
 
 *TL;DR: (1) Back up the private key from the Web Wallet. (2) Import into an existing wallet database on the GUI.*
+
+
+
+
+
+---
+
+*Guide by [T.Mo](https://github.com/merlin217)*
