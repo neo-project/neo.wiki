@@ -103,6 +103,9 @@ Height: height/header height, Nodes: amount of connected nodes
   Please note that:  
   Δt_const is fixed, thus the available Gas is of a fixed amount too. And this amount is a function of the amount of Neo held by the user and the duration between the moments that he or she transferred this amount of Neo into and out of his or her address. The current time is a variable, so the amount of the unavailable Gas also grows through time, which means it is a variable.
 
-4. Usage  
+4. How to Claim Gas
+Gas can be claimed after you transfer your Neo. For example, **someone has Neo in address A and gas is not claimable, he transfer his Neo to himself(address A) then the Neo gas are claimable.**  
+
+5. Usage  
   - To pay to the Neo blockchain for recording 
   - To pay to the Neo blockchain for additional services
