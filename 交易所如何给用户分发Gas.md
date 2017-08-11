@@ -88,15 +88,18 @@ Height: 区块高度/区块头高度, Nodes: 连接节点数量
   每一个Neo都有两种状态：unspent和spent。每一个Gas也有两种状态，available和unavailable。一个Neo的生命周期以转入地址起始，转出地址截止，转入时状态变为unspent，转出时状态变为spent。当Neo处于unspent状态时，所产生的Gas为unavailable状态，即不可提取。当Neo处于spent状态时，期间所产生的Gas变为available，用户可以提取。
 
 3. 数学模型  
-  t_start = Neo变为unspent状态时刻
-  t_end = Neo变为spent状态时刻
-  Δt_const = t_end - t_start
-  Δt_var = t - t_start，t为当前时刻
-  可提取的Gas = f(neo_amount, Δt_const)
-  说明：由于Δt是定量，所以可提取的Gas也是一个定量。可提取Gas的大小取决于所持有的Neo数量以及两个状态的时间差。
-  不可提取的Gas = f(neo_amount, Δt_var)
+  t_start = Neo变为unspent状态时刻  
+  t_end = Neo变为spent状态时刻  
+  Δt_const = t_end - t_start  
+  Δt_var = t - t_start，t为当前时刻  
+  可提取的Gas = f(neo_amount, Δt_const)  
+  说明：由于Δt是定量，所以可提取的Gas也是一个定量。可提取Gas的大小取决于所持有的Neo数量以及两个状态的时间差。  
+  不可提取的Gas = f(neo_amount, Δt_var)  
   说明：由于t是变量，所以不可提取的Gas也随时间增长而不停增长，是一个变量。  
 
-4. 用途
+4. 怎么提取Gas  
+  将地址中的Neo完成一次转账即可，例如： **地址A中有Neo，Gas为不可提取状态， 那么只需要将Neo转给自己，Gas即可变为可提取状态。**  
+
+5. 用途
   - 支付Neo区块链的记账费
   - 支付Neo区块链的附加服务费
