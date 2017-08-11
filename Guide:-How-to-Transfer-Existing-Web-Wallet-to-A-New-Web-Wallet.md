@@ -98,3 +98,9 @@ The previous [app.antshares.org](app.antshares.org) web wallet will stop being m
    ​
 
    ​
+
+
+
+---
+
+*Guide by [T.Mo](https://github.com/merlin217)*
