@@ -5,7 +5,7 @@
 
 3. Calculate the total weight of all the users’ Neo positions, i.e. summing up the weights of each single user.
 
-4. Calculate the total amount of Gas to be distributed and draw them.
+4. Calculate the total amount of Gas to be distributed and claim them.
 
 5. Calculate the proportion of Neo owned by each user and distribute the corresponding amount of Gas to each user based on this proportion.
 
@@ -34,7 +34,7 @@
 
    ​
 
-### The Operational Procedure Taken by Neo to Draw Gas 
+### The Operational Procedure Taken by Neo to Claim Gas 
 1. Run the client
 >./neo-cli.dll /rpc  
 
@@ -67,15 +67,15 @@ Height: height/header height, Nodes: amount of connected nodes
 >show gas  
 ![img](https://github.com/PeterLinX/images/blob/master/gas8.png)
 
-9. Transfer to your own wallet, and by transferring to yourself change the status of Gas to be drawable.
+9. Transfer Neo to yourself to change the status of Gas to be claimable.
 >send NEO AaAHt6Xi51iMCaDaYoDFTFLnGbBN1m75SM 1  
 ![img](https://github.com/PeterLinX/images/blob/master/gas9.png)
 
-10. Get the details of the balances of Neo Gas in the wallet again. Now the status of all the Gas should be drawable. 
+10. Get the details of the balances of Neo Gas in the wallet again. Now the status of all the Gas should be available to claim. 
 >show gas  
 ![img](https://github.com/PeterLinX/images/blob/master/gas10.png)
 
-11. Draw Neo Gas
+11. Claim Neo Gas
 >claim gas  
 ![img](https://github.com/PeterLinX/images/blob/master/gas11.png)
 
@@ -91,7 +91,7 @@ Height: height/header height, Nodes: amount of connected nodes
   Neo Gas represents the right to use the Neo Blockchain. There will be 100 million Neo Gas in total. Neo Gas are generated along with every new block. The issuance will slow down according to a set slowly-decreasing pace, while Neo Gas will go through a generating process to grow from zero to 100 million. Once Neo is acquired, Neo Gas will be generated in the system following the algorithms.
 
 2. Basic Concept  
-  Every Neo has two states, unspent and spent. Each Gas has two states too, which are available and unavailable. A life cycle of a Neo starts from being transferred into an address and ends with being transferred out of that address. When it is transferred in, its state becomes unspent while when it is transferred out, its state becomes spent. When Neo is at the unspent state, its generated Gas will be in unavailable state, in another word, undrawable; when Neo is at the spent state, its generated Gas will be in available state, so the users can draw them.
+  Every Neo has two states, unspent and spent. Each Gas has two states too, which are available and unavailable. A life cycle of a Neo starts from being transferred into an address and ends with being transferred out of that address. When it is transferred in, its state becomes unspent while when it is transferred out, its state becomes spent. When Neo is at the unspent state, its generated Gas will be in unavailable state; when Neo is at the spent state, its generated Gas will be in available state, so the users can claim them.
 
 3. Mathematical Model  
   t_start = the moment that Neo goes into the state of unspent  
@@ -103,8 +103,8 @@ Height: height/header height, Nodes: amount of connected nodes
   Please note that:  
   Δt_const is fixed, thus the available Gas is of a fixed amount too. And this amount is a function of the amount of Neo held by the user and the duration between the moments that he or she transferred this amount of Neo into and out of his or her address. The current time is a variable, so the amount of the unavailable Gas also grows through time, which means it is a variable.
 
-4. How to Claim Gas
-Gas can be claimed after you transfer your Neo. For example, **someone has Neo in address A and gas is not claimable, he transfer his Neo to himself(address A) then the Neo gas are claimable.**  
+4. How to Claim Gas  
+Gas can be claimable after you transfer your Neo. For example, **someone has Neo in address A and gas are not claimable, he transfer his Neo to himself(address A) then the Neo gas are claimable.**  
 
 5. Usage  
   - To pay to the Neo blockchain for recording 
