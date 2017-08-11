@@ -1,14 +1,10 @@
-# Guide: How to Transfer Existing Web Wallet to NEO Client (GUI)
-
-The previous [app.antshares.org](app.antshares.org) web wallet will discontinue its maintenance. It will only retain *Backup Wallet* and *receive* functions. This guide will detail how to transfer your web wallet on [app.antshares.org](app.antshares.org) to the new PC client (GUI). 
+The previous [app.antshares.org](app.antshares.org) web wallet will discontinue its maintenance. It will only retain *Backup Wallet* and *receive* functions. **This guide will detail how to transfer your web wallet on [app.antshares.org](app.antshares.org) to the new PC client (GUI).**
 
 *NOTE: Alternatively, a new web wallet is also available at: https://neowallet.cn/ See [this guide](https://github.com/neo-project/neo/wiki/Guide:-How-to-Transfer-Existing-Web-Wallet-to-A-New-Web-Wallet) for information on how to transfer your wallet to the new web app.*
 
 *Note2: This guide can also be used to import your web wallet on https://neowallet.cn/ on to the client.*
 
 ---
-
-TL;DR: (1) Back up the private key from the Web Wallet. (2) Import into an existing wallet database on the GUI. 
 
 1. ### Backup your Private Key from [app.antshares.org](app.antshares.org)
 
@@ -81,3 +77,7 @@ TL;DR: (1) Back up the private key from the Web Wallet. (2) Import into an exist
    ![GUI9](https://raw.githubusercontent.com/merlin217/NEO/master/Asset_EN/GUI9.jpg)
 
    The wallet is now transferred to your GUI wallet database. Next time when launching the GUI, click on `wallet`, `open wallet database` to restore the database previously created. 
+
+
+
+*TL;DR: (1) Back up the private key from the Web Wallet. (2) Import into an existing wallet database on the GUI.*
