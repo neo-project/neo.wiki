@@ -86,4 +86,4 @@
 
 ---
 
-*教程编写 --[T.Mo](https://github.com/merlin217)*
+*Guide by [T.Mo](https://github.com/merlin217)*
