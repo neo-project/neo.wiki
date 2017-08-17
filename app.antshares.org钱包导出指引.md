@@ -2,10 +2,6 @@
 
 前小蚁网络钱包[app.antshares.org](app.antshares.org)将停止维护，除备份和收款外的其他功能将停止。此教程详解如何将已有网络钱包的私钥导出并导入客户端。
 
-*注1：也有新的网络钱包供选择：https://neowallet.cn/。转用此钱包教程[见这里]()。*
-
-*注2：此教程亦适用于导出https://neowallet.cn/的钱包*
-
 ------
 
 1. ### 备份[app.antshares.org](app.antshares.org) 钱包的私钥
