@@ -43,17 +43,17 @@ NEO-CLI 有以下三个功能：
 
 2、它是一个命令行的钱包，你可以通过命令行与其交互，操纵你的资产，基本功能有：创建钱包、打开钱包、重建钱包索引、显示所有账户、显示所有地址、显示所有资产、创建地址、导入导出私钥、发送资产等。启动方式为：打开 cmd，进入 NEO-CLI 程序所在目录后输入
 
-:dotnet AntSharesDaemon.dll  
+:`dotnet AntSharesDaemon.dll`  
 
 :查看所有命令：进入 NEO-CLI 程序后输入
 
-:help  
+:`help`
 
 3、它包含一个共识机制，可以开启 Consensus 与其它节点达成共识
 
 :开始共识的方式：进入 NEO-CLI 程序后输入
 
-:start consensus   
+:`start consensus`   
 
 :*注：参与共识首先要通过投票选举成为NEO区块链的记账人。
 
