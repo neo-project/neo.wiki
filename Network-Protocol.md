@@ -8,7 +8,7 @@ Convention
 
 1. Byte Order
 
-    All integer types of NEO are Little Endian except for IP address and port number, these 2 are Big Endian.
+    All integer types in NEO are Little Endian except for IP address and port number, these 2 are Big Endian.
 
 1. Hash
 
