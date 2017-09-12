@@ -1,18 +1,18 @@
-Antshares adopts a P2P network structure, in which nodes can communicate with each other through TCP/IP protocol. In this structure, there are two different types of nodes: peer node and validating node (referred to as Bookkeepers in the Antshares Whitepaper). Peer node can broadcast, receive and transfer transactions or blocks, while validating node can create blocks.
+NEO adopts a P2P network structure, in which nodes can communicate with each other through TCP/IP protocol. In this structure, there are two different types of nodes: peer node and validating node (referred to as Bookkeepers in the NEO Whitepaper). Peer node can broadcast, receive and transfer transactions or blocks, while validating node can create blocks.
 
 
-The network protocol of Antshares is roughly similar to bitcoin’s, however, data structure such as blocks or transactions is quite different.
+The network protocol of NEO is roughly similar to bitcoin’s, however, data structure such as blocks or transactions is quite different.
 
 Convention
 ----
 
 1. Byte Order
 
-    All integer types of Antshares are Little Endian except for IP address and port number, these 2 are Big Endian.
+    All integer types of NEO are Little Endian except for IP address and port number, these 2 are Big Endian.
 
 1. Hash
 
-   Two different hash functions are used in Antshares: SHA256 and RIPEMD160. SHA256 is used to generate a long hash value, and RIPEMD160 is used to generate a short hash value. In general, we get an object's hash value by using hash function twice. For example, we use SHA256 twice when we want to generate block's or transaction's hash value. When generating a contract address, we will use SHA256 function first and then use RIPEMD160.
+   Two different hash functions are used in NEO: SHA256 and RIPEMD160. SHA256 is used to generate a long hash value, and RIPEMD160 is used to generate a short hash value. In general, we get an object's hash value by using hash function twice. For example, we use SHA256 twice when we want to generate block's or transaction's hash value. When generating a contract address, we will use SHA256 function first and then use RIPEMD160.
 
    In addition, the block will also use a hash structure called Merkle Tree. It computes the hash of each transaction and combines one another then hash again, repeats this process until there is only one root hash (Merkle Root).
 
@@ -38,7 +38,7 @@ Convention
 
 1. Fixed-point Number
 
-   Data in Antshares such as amount or price are 64 bit fixed-point number and the precision of decimal part is 10<sup>-8</sup>，range：[-2<sup>63</sup>/10<sup>8</sup>, +2<sup>63</sup>/10<sup>8</sup>)
+   Data in NEO such as amount or price are 64 bit fixed-point number and the precision of decimal part is 10<sup>-8</sup>，range：[-2<sup>63</sup>/10<sup>8</sup>, +2<sup>63</sup>/10<sup>8</sup>)
 
 Data Type
 -------
@@ -92,7 +92,7 @@ Data Type
    |60*?|Outputs|tx_out[]|output|
    |?*?|Scripts|script[]|List of scripts used to validate the transaction|
 
-   All processes in Antshares system are recorded in transactions. There are several types of transactions:
+   All processes in NEO system are recorded in transactions. There are several types of transactions:
 
    |Value|Name|System Fee|Description|
    |---|---|---|---|
@@ -127,9 +127,9 @@ Data Type
       |4|Nonce|uint32|random number|
       |-|-|-|public filed of transaction|
 
-      Asset managers can create the assets that have been registered in Antshares' block chain through IssueTransaction, and sent them to any address.
+      Asset managers can create the assets that have been registered in NEO' block chain through IssueTransaction, and sent them to any address.
 
-      In particular, if the assets which being issued are AntShares, then the transaction will be sent free.
+      In particular, if the assets which being issued are NEO, then the transaction will be sent free.
 
       Random number in the transaction is used to avoid hash collision.
 
@@ -163,7 +163,7 @@ Data Type
       |32*?|Enrollments|uint256[]|List of the hash values on the enrollment form|
       |-|-|-|public filed of transaction|
 
-      This transaction represents a vote, which indicates that the sponsor wants to vote on one or more of the registered validator candidates. It can be voted to 1024 candidates at maximum and one people at minmum. The weight of the vote is equal to the number of AntShares in this transaction.
+      This transaction represents a vote, which indicates that the sponsor wants to vote on one or more of the registered validator candidates. It can be voted to 1024 candidates at maximum and one people at minmum. The weight of the vote is equal to the number of NEO in this transaction.
 
    + RegisterTransaction
 
@@ -177,7 +177,7 @@ Data Type
       |20|Admin|uint160|hash value of issuer's contract|
       |-|-|-|public filed of transaction|
 
-      If you want to create a new asset in the blockchain of Antshares, you need to register the asset.
+      If you want to create a new asset in the blockchain of NEO, you need to register the asset.
 
       Following are some types of asset that you may choose:
 
@@ -191,7 +191,7 @@ Data Type
 
       Each type of asset has its own specific limits.
 
-      AntShares and AntCoins are the system's built-in assets, so they cannot be created except for creating them in Genesis block (i.e., the block whose height is 0).
+      NEO and AntCoins are the system's built-in assets, so they cannot be created except for creating them in Genesis block (i.e., the block whose height is 0).
 
       When creating the equity-like assets, total amount should be limited and transactions need to be signed by both the sender and the receiver.
 
