@@ -28,11 +28,11 @@ NEO-CLI is a command-line client (wallet) for developers. Developers have two wa
 *Using the CLI (command-line interface) commands. For example, you can create a wallet, generate an address, etc. 
 *Through Remote Procedure Call (RPC). For example, you can transfer to the designated address, acquire the block information of the designated height, acquire the information of the designated trade, etc. 
 
-NEO-CLI can be downloaded at: 
+''NEO-CLI can be downloaded at:''
 
-[https://github.com/neo-project/neo-cli/releases github.com/neo-project/neo-cli/releases]
+::''[https://github.com/neo-project/neo-cli/releases github.com/neo-project/neo-cli/releases]''
 
-NEO-CLI has three features as listed below: 
+'''NEO-CLI has three features as listed below:'''
 
 1. Every NEO node optionally provides an API to retrieve blockchain data from the nodes. This facilitates the development of blockchain applications. The interfaces are provided through (JSON-RPC)[http://www.jsonrpc.org/specification] while the bottom communications use HTTP/HTTPS protocols. 
 
@@ -58,7 +58,7 @@ NEO-CLI has three features as listed below:
 
    help
 
-3.It includes a consensus mechanism. You can run this mechanism to reach a consensus with the other nodes. 
+3. It includes a consensus mechanism. You can run this mechanism to reach a consensus with the other nodes. 
 
 ::To start consensus: 
 
@@ -74,9 +74,11 @@ A wallet is used to store the information of the accounts (both public keys and 
 
 The exchange must have an online wallet to manage the deposit addresses of the users. Both NEO-CLI and NEO-GUI can create wallets. The wallet files created by any of these two clients can be used by the other one. 
 
-*Exchanges do not have to create a wallet for every address. An online wallet usually keeps all deposit addresses of a user. A cold wallet (offline wallet) is another storage option which provides better security.*
+'''Note: Exchanges do not have to create a wallet for every address. An online wallet usually keeps all deposit addresses of a user. A cold wallet (offline wallet) is another storage option which provides better security.'''
 
-For NEO-CLI (Download)[https://github.com/neo-project/neo-cli/releases]
+===NEO-CLI===
+
+[https://github.com/neo-project/neo-cli/releases Download]
 
 How to create a wallet：
 
@@ -86,11 +88,13 @@ How to create a wallet：
 
 < path > is the directory and the file name of the wallet. There is no limitation on the file extension. For example, you can type: create wallet mywallet.db3. You will be asked to set a password after you press Enter. 
 
-For NEO-GUI [https://github.com/neo-project/neo-gui/releases Download]
+===NEO-GUI===
+
+[https://github.com/neo-project/neo-gui/releases Download]
 
 How to create a wallet：
 
-:In the menu, click Wallet, then click New Wallet Database. Choose the directory to save the wallet file, and then set a password for the wallet.  
+:In the menu, click <code>Wallet</code>, then click <code>New Wallet Database</code>. Choose the directory to save the wallet file, and then set a password for the wallet.  
 
 Other operations related to the wallet can also be done using both clients. The wallet should be kept open all the time to respond to the withdrawal requests of the users. For security reasons, the wallets should be run in an independent server on which the firewall is configured properly. 
 
@@ -131,23 +135,23 @@ Regarding user deposit, the exchange need to be informed about the following:
 
 7. In the exchange, the transfer between users should not be recorded through the blockchain. In general, it modifies the user's balance in the database directly. Only deposits and withdrawals should be recorded on the blockchain.
 
-'''Regarding the 3rd point mentioned above:'''
+''Regarding the 3rd point mentioned above:''
 
-The exchange needs to write code to monitor every transaction in a block and record all the transactions related to the exchanges addresses in the database. If a deposit occur, then the balance of the user should be updated. 
+''The exchange needs to write code to monitor every transaction in a block and record all the transactions related to the exchanges addresses in the database. If a deposit occur, then the balance of the user should be updated.''
 
 
-'''Detailed introduction:'''
+===Detailed Introduction===
 
 Developers can use getblock method of NEO-CLI API as follows:    
 
-   getblock < index > [verbose]
+:::<code>getblock <index> [verbose]</code>
 
-< index > is the block index. [verbose] is 0 by default. When [verbose] is 0, the method returns the serialized block information in Hexadecimal. You should deserialize the hex string to get the detailed information of the block. When [verbose] is 1, the method returns the detailed information of the corresponding block in Json format.  
+<code><index></code> is the block index. <code>[verbose]</code> is 0 by default. When <code>[verbose]</code> is 0, the method returns the serialized block information in Hexadecimal. You should deserialize the hex string to get the detailed information of the block. When <code>[verbose]</code> is 1, the method returns the detailed information of the corresponding block in Json format.  
 
 The block information of a block includes the input and output of the transactions. The exchange needs to record all its related transactions. The output of the transactions is in fact the trading records of the withdrawals of a user. When the exchange sees any of its addresses in the output of the transactions, it will update the NEO/NEO GAS balance of the corresponding user who owns this deposit address. The exchange can also do as follows: if it finds an address within the exchange as the output of the transaction, then it records the deposit in its database and modifies the user’s balance after several confirmations. (If it is not going to match the operation with other blockchains, then it is not necessary to do this.) 
 
 
-*Note: Method getblockcount returns the count of the blocks in the main chain. The first parameter of Method getblock is < index> which is the block index. Block index = Block height = The count of the blocks – 1. If getblockcount returns 1234, you should use getblock 1233 to get the information of the latest block. 
+*Note: Method getblockcount returns the count of the blocks in the main chain. The first parameter of Method getblock is <code><index></code> which is the block index. Block index = Block height = The count of the blocks – 1. If getblockcount returns 1234, you should use getblock 1233 to get the information of the latest block. 
 *The deposit and withdrawal transactions (NEO/NEO GAS) are all in a type named ContractTransaction. The exchanges only need to care about the ones of ContractTransaction type when they check through the transactions in a block. 
 *The first transaction of every block must be MinerTransaction. To traverse the blockchain, you can neglect or jump over the first transaction. 
 *Neo system takes the transaction as a record unit.
@@ -162,9 +166,9 @@ Withdrawals can be done by following:
 
 The third step in detail:
 
-First, open the wallet using open wallet < path > command in NEO-CLI (The following operations can be processed only after the wallet opened). Then use the sendtoaddress < asset_id > < address > < value > method in the API of NEO-CLI NEO-CLI. The < asset_id > refers to the asset ID, the < address > refers to the   withdrawal address, and the < value > is for the withdrawal amount. When the transaction is sent, the transaction details are returned in the Json format. The transaction ID can be extracted from the transaction and be recorded in the database.
+First, open the wallet using open wallet <code><path></code> command in NEO-CLI (The following operations can be processed only after the wallet opened). Then use the sendtoaddress <code><asset_id></code> <code><address></code> <code><value></code> method in the API of NEO-CLI NEO-CLI. The <code><asset_id></code> refers to the asset ID, the <code><address></code> refers to the   withdrawal address, and the <code><value></code> is for the withdrawal amount. When the transaction is sent, the transaction details are returned in the Json format. The transaction ID can be extracted from the transaction and be recorded in the database.
 
-*Note: the < value > here refers to the actual amount, instead of the amount multiplied by 10^8.
+*Note: the <code><value></code> here refers to the actual amount, instead of the amount multiplied by 10^8.
 * Note: NEO transfer amount must be an integer. If the decimal is transferred to NEO, then the blockchain will not confirm it since the loose change in the wallet will be inaccurate. It will be needed to rebuild wallet index, which is to recalculate the transactions and change of the wallet.
 
 The fourth steps in detail:
