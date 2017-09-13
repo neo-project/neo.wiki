@@ -66,7 +66,7 @@ NEO-CLI is a command-line client (wallet) for developers. Developers have two wa
 
    start consensus
 
-*''Note: To participate in establishing the consensus, you must first be elected to be a NEO blockchain consensus node through voting.''
+*'''Note: To participate in establishing the consensus, you must first be elected to be a NEO blockchain consensus node through voting.'''
 
 == Creating a wallet ==
 
@@ -121,19 +121,19 @@ The addresses will be automatically exported to the file address.txt. The exchan
 
 Regarding user deposit, the exchange need to be informed about the following:
 
-1. NEO blockchain has only one main chain without side chains, will not fork, and will not have isolated blocks.
+#NEO blockchain has only one main chain without side chains, will not fork, and will not have isolated blocks.
 
-2. A transaction recorded in NEO blockchain cannot be tampered with, which mean a confirmation represents a deposit success.
+#A transaction recorded in NEO blockchain cannot be tampered with, which mean a confirmation represents a deposit success.
 
-3. There is no notification when the amount of asset in an address changes. The wallet does not have an interface to query all transactions for an address. See below for description on how to solve this. 
+#There is no notification when the amount of asset in an address changes. The wallet does not have an interface to query all transactions for an address. See below for description on how to solve this. 
 
-4. In general, the balance of the deposit address in the exchange is not equal to the balance of that the user has in the exchange. The reason is that when transferring or withdrawing, the NEO wallet will look through one or more addresses in the wallet, find the minimal loose change that meets the requirement and adds up to the total sum of the transaction and then serve that as the input, instead of withdrawing from a specified address (unless the exchange rewrites some functions of NEO wallet to meet their own needs). There are also other operations that may lead to balance inequality. An example is if the exchange transfers part of the assets to its cold wallets.
+#In general, the balance of the deposit address in the exchange is not equal to the balance of that the user has in the exchange. The reason is that when transferring or withdrawing, the NEO wallet will look through one or more addresses in the wallet, find the minimal loose change that meets the requirement and adds up to the total sum of the transaction and then serve that as the input, instead of withdrawing from a specified address (unless the exchange rewrites some functions of NEO wallet to meet their own needs). There are also other operations that may lead to balance inequality. An example is if the exchange transfers part of the assets to its cold wallets.
 
-5. There are more than two assets (NEO and NEO GAS) in a NEO address. More assets issued by users (such as stock or token) can be stored. The exchange should determine the type of assets when user deposit. Neither regard other assets as NEO shares or NEO GAS nor confuse the withdrawal of NEO with NEO GAS. The asset type need to be determined specifically.
+#There are more than two assets (NEO and NEO GAS) in a NEO address. More assets issued by users (such as stock or token) can be stored. The exchange should determine the type of assets when user deposit. Neither regard other assets as NEO shares or NEO GAS nor confuse the withdrawal of NEO with NEO GAS. The asset type need to be determined specifically.
 
-6. NEO wallet is a full node, which needs to stay online to synchronize blocks. You can view the block synchronization status through the show state in the CLI, where the left side is the local block height, while the right side is the node block height.
+#NEO wallet is a full node, which needs to stay online to synchronize blocks. You can view the block synchronization status through the show state in the CLI, where the left side is the local block height, while the right side is the node block height.
 
-7. In the exchange, the transfer between users should not be recorded through the blockchain. In general, it modifies the user's balance in the database directly. Only deposits and withdrawals should be recorded on the blockchain.
+#In the exchange, the transfer between users should not be recorded through the blockchain. In general, it modifies the user's balance in the database directly. Only deposits and withdrawals should be recorded on the blockchain.
 
 ''Regarding the 3rd point mentioned above:''
 
