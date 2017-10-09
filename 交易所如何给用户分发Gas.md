@@ -32,7 +32,7 @@
   Tn= 第n次快照时刻与第n-1次快照时刻间隔  
   NeoAmountA1 = A用户第1次快照时刻持仓量  
   NeoAmountA = NeoAmountA1 * T1 + … + NeoAmountAn * Tn  
-  NeoAmountTotal = (NeoAmountA + … + NeoAmountZ) * (T1 + ... + Tn)  
+  NeoAmountTotal = NeoAmountA + … + NeoAmountZ  
   NeoRatioA = NeoAmountA / NeoAmountTotal  
   所以A用户应得Gas数量为：  
   DistributedGasA = TotalNeoGas * NeoRatioA  
