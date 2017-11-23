@@ -9,6 +9,7 @@ Smart Contract
 ------------------
 1. [NeoContract ABI](https://github.com/neo-project/proposals/pull/12): ABI(application binary interface) will be implemented in all NEO clients.
 1. [Dynamic Contract Invocation](https://github.com/neo-project/proposals/pull/19): With dynamic invocation, smart contracts will gain the ability to invoke arbitrary contracts at runtime.
+1. More APIs: Add more practical APIs for smart contracts.
 
 Others
 -----------
