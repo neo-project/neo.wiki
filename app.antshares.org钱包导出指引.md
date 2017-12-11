@@ -1,12 +1,12 @@
 # 教程：如何把网页版钱包备份导入到客户端
 
-前小蚁网络钱包[app.antshares.org](app.antshares.org)将停止维护，除备份和收款外的其他功能将停止。此教程详解如何将已有网络钱包的私钥导出并导入客户端。
+前小蚁网络钱包[app.antshares.org](https://app.antshares.org/)将停止维护，除备份和收款外的其他功能将停止。此教程详解如何将已有网络钱包的私钥导出并导入客户端。
 
 ------
 
-1. ### 备份[app.antshares.org](app.antshares.org) 钱包的私钥
+1. ### 备份[app.antshares.org](https://app.antshares.org/) 钱包的私钥
 
-      (1) 打开谷歌Chrome/Windows Edge浏览器，登入你的[app.antshares.org](app.antshares.org)钱包。点击左边栏里的`收款`
+      (1) 打开谷歌Chrome/Windows Edge浏览器，登入你的[app.antshares.org](https://app.antshares.org/)钱包。点击左边栏里的`收款`
 
       ![4](https://raw.githubusercontent.com/merlin217/NEO/master/Asset_CN/4.png)
 
