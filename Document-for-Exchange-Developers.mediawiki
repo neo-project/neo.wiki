@@ -18,7 +18,7 @@
 ##Assign the addresses to the users when the users deposit
 #Develop programs to fulfil the following functions:
 ##Monitor new blocks through the API of the wallet (getblock method)
-##User imformation based depositing
+##User information based depositing
 ##Save the trading records related to the exchange
 #Other standard operations to connect to the website of the exchange
 
