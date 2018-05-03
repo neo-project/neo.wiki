@@ -1,4 +1,4 @@
-Each Antshares node has a set of optional APIs for accessing blockchain data and making things easier for development of blockchain apps. APIs are provided via [JSON-RPC](http://www.jsonrpc.org/specification) , comm at bottom layer is with http/https protocol. To initiate a node that provides rpc services, run the following command:
+Each NEO node has a set of optional APIs for accessing blockchain data and making things easier for development of blockchain apps. APIs are provided via [JSON-RPC](http://www.jsonrpc.org/specification) , comm at bottom layer is with http/https protocol. To initiate a node that provides rpc services, run the following command:
 
 ```
 dotnet AntSharesDaemon.dll /rpc
