@@ -1,5 +1,3 @@
-# Neo Virtual Machine (NeoVM) Specification (N3 V3.8)
-
 **Version: 1.0**
 **Status: Draft**
 **Last Updated: 2025-03-08**
